@@ -1,0 +1,436 @@
+[
+ {
+  "affairId": 20264653,
+  "shortId": "26.4653",
+  "title": "Internationale KI-Sicherheit mit Schweizer Führungsanspruch gestalten",
+  "council": "NR",
+  "submitted": "2026-10-02",
+  "roles": [
+   {
+    "type": "cosign",
+    "id": 17401,
+    "name": "Schmaltz Anna-Béatrice"
+   },
+   {
+    "type": "cosign",
+    "id": 4288,
+    "name": "Schlatter Marionna"
+   },
+   {
+    "type": "cosign",
+    "id": 3999,
+    "name": "Prelicz-Huber Katharina"
+   },
+   {
+    "type": "cosign",
+    "id": 4268,
+    "name": "Gysin Greta"
+   },
+   {
+    "type": "cosign",
+    "id": 17404,
+    "name": "de Meuron Andrea"
+   },
+   {
+    "type": "cosign",
+    "id": 4315,
+    "name": "Brenzikofer Florence"
+   },
+   {
+    "type": "cosign",
+    "id": 4289,
+    "name": "Schneider Meret"
+   },
+   {
+    "type": "cosign",
+    "id": 4278,
+    "name": "Michaud Gigon Sophie"
+   },
+   {
+    "type": "cosign",
+    "id": 15304,
+    "name": "Chollet Clarence"
+   },
+   {
+    "type": "cosign",
+    "id": 4247,
+    "name": "Baumann Kilian"
+   },
+   {
+    "type": "cosign",
+    "id": 4221,
+    "name": "Töngi Michael"
+   },
+   {
+    "type": "cosign",
+    "id": 4280,
+    "name": "Porchet Léonore"
+   },
+   {
+    "type": "cosign",
+    "id": 4327,
+    "name": "Mahaim Raphaël"
+   },
+   {
+    "type": "cosign",
+    "id": 4253,
+    "name": "Clivaz Christophe"
+   },
+   {
+    "type": "cosign",
+    "id": 16804,
+    "name": "Gantenbein Laura"
+   },
+   {
+    "type": "cosign",
+    "id": 4246,
+    "name": "Badertscher Christine"
+   },
+   {
+    "type": "cosign",
+    "id": 4298,
+    "name": "Weichelt Manuela"
+   },
+   {
+    "type": "cosign",
+    "id": 4286,
+    "name": "Ryser Franziska"
+   },
+   {
+    "type": "author",
+    "id": 4245,
+    "name": "Andrey Gerhard"
+   }
+  ]
+ },
+ {
+  "affairId": 20264654,
+  "shortId": "26.4654",
+  "title": "Internationale KI-Sicherheit mit Schweizer Führungsanspruch gestalten",
+  "council": "NR",
+  "submitted": "2026-10-02",
+  "roles": [
+   {
+    "type": "cosign",
+    "id": 4094,
+    "name": "Hess Lorenz"
+   },
+   {
+    "type": "cosign",
+    "id": 11508,
+    "name": "Bally Maya"
+   },
+   {
+    "type": "cosign",
+    "id": 4214,
+    "name": "Gugger Niklaus-Samuel"
+   },
+   {
+    "type": "cosign",
+    "id": 4275,
+    "name": "Maitre Vincent"
+   },
+   {
+    "type": "cosign",
+    "id": 10819,
+    "name": "Bürgin Yvonne"
+   },
+   {
+    "type": "cosign",
+    "id": 4331,
+    "name": "Jost Marc"
+   },
+   {
+    "type": "cosign",
+    "id": 11505,
+    "name": "Fonio Giorgio"
+   },
+   {
+    "type": "cosign",
+    "id": 4271,
+    "name": "Kamerzin Sidney"
+   },
+   {
+    "type": "cosign",
+    "id": 4284,
+    "name": "Roth Pasquier Marie-France"
+   },
+   {
+    "type": "cosign",
+    "id": 10811,
+    "name": "Nause Reto"
+   },
+   {
+    "type": "cosign",
+    "id": 4052,
+    "name": "Ritter Markus"
+   },
+   {
+    "type": "cosign",
+    "id": 4333,
+    "name": "Meier Andreas"
+   },
+   {
+    "type": "cosign",
+    "id": 1109,
+    "name": "Pfister Gerhard"
+   },
+   {
+    "type": "cosign",
+    "id": 4305,
+    "name": "Wismer-Felder Priska"
+   },
+   {
+    "type": "cosign",
+    "id": 10816,
+    "name": "Blunschy Dominik"
+   },
+   {
+    "type": "author",
+    "id": 10817,
+    "name": "Chappuis Isabelle"
+   }
+  ]
+ },
+ {
+  "affairId": 20264655,
+  "shortId": "26.4655",
+  "title": "Internationale KI-Sicherheit mit Schweizer Führungsanspruch gestalten",
+  "council": "NR",
+  "submitted": "2026-10-02",
+  "roles": [
+   {
+    "type": "cosign",
+    "id": 10852,
+    "name": "Rüegsegger Hans Jörg"
+   },
+   {
+    "type": "cosign",
+    "id": 10850,
+    "name": "Calame Didier"
+   },
+   {
+    "type": "cosign",
+    "id": 10840,
+    "name": "Pahud Yvan"
+   },
+   {
+    "type": "cosign",
+    "id": 4090,
+    "name": "Amaudruz Céline"
+   },
+   {
+    "type": "cosign",
+    "id": 14803,
+    "name": "Glur Christian"
+   },
+   {
+    "type": "cosign",
+    "id": 10838,
+    "name": "Vontobel Erich"
+   },
+   {
+    "type": "cosign",
+    "id": 4154,
+    "name": "Addor Jean-Luc"
+   },
+   {
+    "type": "cosign",
+    "id": 4334,
+    "name": "Bläsi Thomas"
+   },
+   {
+    "type": "author",
+    "id": 10835,
+    "name": "Freymond Sylvain"
+   }
+  ]
+ },
+ {
+  "affairId": 20264656,
+  "shortId": "26.4656",
+  "title": "Internationale KI-Sicherheit mit Schweizer Führungsanspruch gestalten",
+  "council": "NR",
+  "submitted": "2026-10-02",
+  "roles": [
+   {
+    "type": "cosign",
+    "id": 14810,
+    "name": "Stämpfli Fabienne"
+   },
+   {
+    "type": "author",
+    "id": 4208,
+    "name": "Jauslin Matthias Samuel"
+   }
+  ]
+ },
+ {
+  "affairId": 20264657,
+  "shortId": "26.4657",
+  "title": "Internationale KI-Sicherheit mit Schweizer Führungsanspruch gestalten",
+  "council": "NR",
+  "submitted": "2026-10-02",
+  "roles": [
+   {
+    "type": "cosign",
+    "id": 17201,
+    "name": "Locher Miriam"
+   },
+   {
+    "type": "cosign",
+    "id": 17301,
+    "name": "Dünki-Bättig Michèle"
+   },
+   {
+    "type": "cosign",
+    "id": 4295,
+    "name": "Suter Gabriela"
+   },
+   {
+    "type": "cosign",
+    "id": 4281,
+    "name": "Pult Jon"
+   },
+   {
+    "type": "cosign",
+    "id": 4223,
+    "name": "Molina Fabian"
+   },
+   {
+    "type": "cosign",
+    "id": 10828,
+    "name": "Candan Hasan"
+   },
+   {
+    "type": "cosign",
+    "id": 10824,
+    "name": "Rosenwasser Anna"
+   },
+   {
+    "type": "cosign",
+    "id": 4199,
+    "name": "Seiler Graf Priska"
+   },
+   {
+    "type": "cosign",
+    "id": 4219,
+    "name": "Crottaz Brigitte"
+   },
+   {
+    "type": "cosign",
+    "id": 10813,
+    "name": "Brizzi Simona"
+   },
+   {
+    "type": "cosign",
+    "id": 4057,
+    "name": "Wermuth Cédric"
+   },
+   {
+    "type": "cosign",
+    "id": 10827,
+    "name": "Tschopp Jean"
+   },
+   {
+    "type": "cosign",
+    "id": 14105,
+    "name": "De Ventura Linda"
+   },
+   {
+    "type": "cosign",
+    "id": 10822,
+    "name": "Zybach Ursula"
+   },
+   {
+    "type": "cosign",
+    "id": 4320,
+    "name": "Amoos Emmanuel"
+   },
+   {
+    "type": "author",
+    "id": 4197,
+    "name": "Marti Min Li"
+   }
+  ]
+ },
+ {
+  "affairId": 20264658,
+  "shortId": "26.4658",
+  "title": "Internationale KI-Sicherheit mit Schweizer Führungsanspruch gestalten",
+  "council": "NR",
+  "submitted": "2026-10-02",
+  "roles": [
+   {
+    "type": "cosign",
+    "id": 4254,
+    "name": "Cottier Damien"
+   },
+   {
+    "type": "cosign",
+    "id": 4194,
+    "name": "Wehrli Laurent"
+   },
+   {
+    "type": "cosign",
+    "id": 4329,
+    "name": "Ruch Daniel"
+   },
+   {
+    "type": "cosign",
+    "id": 10807,
+    "name": "Gianini Simone"
+   },
+   {
+    "type": "cosign",
+    "id": 10809,
+    "name": "Gobet Nadine"
+   },
+   {
+    "type": "cosign",
+    "id": 10804,
+    "name": "Balmer Bettina"
+   },
+   {
+    "type": "cosign",
+    "id": 4202,
+    "name": "Sauter Regine"
+   },
+   {
+    "type": "cosign",
+    "id": 4077,
+    "name": "Feller Olivier"
+   },
+   {
+    "type": "cosign",
+    "id": 10803,
+    "name": "Aellen Cyril"
+   },
+   {
+    "type": "cosign",
+    "id": 4265,
+    "name": "Giacometti Anna"
+   },
+   {
+    "type": "cosign",
+    "id": 10810,
+    "name": "Michel Simon"
+   },
+   {
+    "type": "cosign",
+    "id": 4259,
+    "name": "Farinelli Alex"
+   },
+   {
+    "type": "cosign",
+    "id": 3912,
+    "name": "Wasserfallen Christian"
+   },
+   {
+    "type": "author",
+    "id": 4256,
+    "name": "de Montmollin Simone"
+   }
+  ]
+ }
+]

@@ -1,0 +1,2858 @@
+[
+ {
+  "id": 11508,
+  "name": "Bally Maya",
+  "council": "NR",
+  "canton": "AG",
+  "cantonName": "Aargau",
+  "party": "M-E",
+  "faction": "M-E",
+  "stance": "signer",
+  "motions": [
+   "26.4654"
+  ]
+ },
+ {
+  "id": 10813,
+  "name": "Brizzi Simona",
+  "council": "NR",
+  "canton": "AG",
+  "cantonName": "Aargau",
+  "party": "SP",
+  "faction": "S",
+  "stance": "signer",
+  "motions": [
+   "26.4657"
+  ]
+ },
+ {
+  "id": 4158,
+  "name": "Burgherr Thomas",
+  "council": "NR",
+  "canton": "AG",
+  "cantonName": "Aargau",
+  "party": "SVP",
+  "faction": "V",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4266,
+  "name": "Giezendanner Benjamin",
+  "council": "NR",
+  "canton": "AG",
+  "cantonName": "Aargau",
+  "party": "SVP",
+  "faction": "V",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4161,
+  "name": "Glarner Andreas",
+  "council": "NR",
+  "canton": "AG",
+  "cantonName": "Aargau",
+  "party": "SVP",
+  "faction": "V",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 14803,
+  "name": "Glur Christian",
+  "council": "NR",
+  "canton": "AG",
+  "cantonName": "Aargau",
+  "party": "SVP",
+  "faction": "V",
+  "stance": "signer",
+  "motions": [
+   "26.4655"
+  ]
+ },
+ {
+  "id": 4314,
+  "name": "Heimgartner Stefanie",
+  "council": "NR",
+  "canton": "AG",
+  "cantonName": "Aargau",
+  "party": "SVP",
+  "faction": "V",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4317,
+  "name": "Huber Alois",
+  "council": "NR",
+  "canton": "AG",
+  "cantonName": "Aargau",
+  "party": "SVP",
+  "faction": "V",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4208,
+  "name": "Jauslin Matthias Samuel",
+  "council": "NR",
+  "canton": "AG",
+  "cantonName": "Aargau",
+  "party": "glp",
+  "faction": "GL",
+  "stance": "proposer",
+  "motions": [
+   "26.4656"
+  ]
+ },
+ {
+  "id": 4218,
+  "name": "Kälin Irène",
+  "council": "NR",
+  "canton": "AG",
+  "cantonName": "Aargau",
+  "party": "GRÜNE",
+  "faction": "G",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4333,
+  "name": "Meier Andreas",
+  "council": "NR",
+  "canton": "AG",
+  "cantonName": "Aargau",
+  "party": "M-E",
+  "faction": "M-E",
+  "stance": "signer",
+  "motions": [
+   "26.4654"
+  ]
+ },
+ {
+  "id": 17101,
+  "name": "Portmann Barbara",
+  "council": "NR",
+  "canton": "AG",
+  "cantonName": "Aargau",
+  "party": "glp",
+  "faction": "GL",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 10801,
+  "name": "Riner Christoph",
+  "council": "NR",
+  "canton": "AG",
+  "cantonName": "Aargau",
+  "party": "SVP",
+  "faction": "V",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4313,
+  "name": "Riniker Maja",
+  "council": "NR",
+  "canton": "AG",
+  "cantonName": "Aargau",
+  "party": "FDP-Liberale",
+  "faction": "RL",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4295,
+  "name": "Suter Gabriela",
+  "council": "NR",
+  "canton": "AG",
+  "cantonName": "Aargau",
+  "party": "SP",
+  "faction": "S",
+  "stance": "signer",
+  "motions": [
+   "26.4657"
+  ]
+ },
+ {
+  "id": 4057,
+  "name": "Wermuth Cédric",
+  "council": "NR",
+  "canton": "AG",
+  "cantonName": "Aargau",
+  "party": "SP",
+  "faction": "S",
+  "stance": "signer",
+  "motions": [
+   "26.4657"
+  ]
+ },
+ {
+  "id": 4249,
+  "name": "Binder-Keller Marianne",
+  "council": "SR",
+  "canton": "AG",
+  "cantonName": "Aargau",
+  "party": "M-E",
+  "faction": "M-E",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4189,
+  "name": "Burkart Thierry",
+  "council": "SR",
+  "canton": "AG",
+  "cantonName": "Aargau",
+  "party": "FDP-Liberale",
+  "faction": "RL",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4282,
+  "name": "Rechsteiner Thomas",
+  "council": "NR",
+  "canton": "AI",
+  "cantonName": "Appenzell I.-Rh.",
+  "party": "M-E",
+  "faction": "M-E",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4056,
+  "name": "Fässler Daniel",
+  "council": "SR",
+  "canton": "AI",
+  "cantonName": "Appenzell I.-Rh.",
+  "party": "M-E",
+  "faction": "M-E",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 16706,
+  "name": "Bischof Edgar",
+  "council": "NR",
+  "canton": "AR",
+  "cantonName": "Appenzell A.-Rh.",
+  "party": "SVP",
+  "faction": "V",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4075,
+  "name": "Caroni Andrea",
+  "council": "SR",
+  "canton": "AR",
+  "cantonName": "Appenzell A.-Rh.",
+  "party": "FDP-Liberale",
+  "faction": "RL",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4246,
+  "name": "Badertscher Christine",
+  "council": "NR",
+  "canton": "BE",
+  "cantonName": "Bern",
+  "party": "GRÜNE",
+  "faction": "G",
+  "stance": "signer",
+  "motions": [
+   "26.4653"
+  ]
+ },
+ {
+  "id": 4247,
+  "name": "Baumann Kilian",
+  "council": "NR",
+  "canton": "BE",
+  "cantonName": "Bern",
+  "party": "GRÜNE",
+  "faction": "G",
+  "stance": "signer",
+  "motions": [
+   "26.4653"
+  ]
+ },
+ {
+  "id": 4102,
+  "name": "Bertschy Kathrin",
+  "council": "NR",
+  "canton": "BE",
+  "cantonName": "Bern",
+  "party": "glp",
+  "faction": "GL",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4157,
+  "name": "Bühler Manfred",
+  "council": "NR",
+  "canton": "BE",
+  "cantonName": "Bern",
+  "party": "SVP",
+  "faction": "V",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4262,
+  "name": "Funiciello Tamara",
+  "council": "NR",
+  "canton": "BE",
+  "cantonName": "Bern",
+  "party": "SP",
+  "faction": "S",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4263,
+  "name": "Gafner Andreas",
+  "council": "NR",
+  "canton": "BE",
+  "cantonName": "Bern",
+  "party": "EDU",
+  "faction": "V",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4083,
+  "name": "Grossen Jürg",
+  "council": "NR",
+  "canton": "BE",
+  "cantonName": "Bern",
+  "party": "glp",
+  "faction": "GL",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4310,
+  "name": "Guggisberg Lars",
+  "council": "NR",
+  "canton": "BE",
+  "cantonName": "Bern",
+  "party": "SVP",
+  "faction": "V",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4163,
+  "name": "Hess Erich",
+  "council": "NR",
+  "canton": "BE",
+  "cantonName": "Bern",
+  "party": "SVP",
+  "faction": "V",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4094,
+  "name": "Hess Lorenz",
+  "council": "NR",
+  "canton": "BE",
+  "cantonName": "Bern",
+  "party": "M-E",
+  "faction": "M-E",
+  "stance": "signer",
+  "motions": [
+   "26.4654"
+  ]
+ },
+ {
+  "id": 4331,
+  "name": "Jost Marc",
+  "council": "NR",
+  "canton": "BE",
+  "cantonName": "Bern",
+  "party": "EVP",
+  "faction": "M-E",
+  "stance": "signer",
+  "motions": [
+   "26.4654"
+  ]
+ },
+ {
+  "id": 10832,
+  "name": "Knutti Thomas",
+  "council": "NR",
+  "canton": "BE",
+  "cantonName": "Bern",
+  "party": "SVP",
+  "faction": "V",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4130,
+  "name": "Masshardt Nadine",
+  "council": "NR",
+  "canton": "BE",
+  "cantonName": "Bern",
+  "party": "SP",
+  "faction": "S",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 10811,
+  "name": "Nause Reto",
+  "council": "NR",
+  "canton": "BE",
+  "cantonName": "Bern",
+  "party": "M-E",
+  "faction": "M-E",
+  "stance": "signer",
+  "motions": [
+   "26.4654"
+  ]
+ },
+ {
+  "id": 10852,
+  "name": "Rüegsegger Hans Jörg",
+  "council": "NR",
+  "canton": "BE",
+  "cantonName": "Bern",
+  "party": "SVP",
+  "faction": "V",
+  "stance": "signer",
+  "motions": [
+   "26.4655"
+  ]
+ },
+ {
+  "id": 14809,
+  "name": "Schmezer Ueli",
+  "council": "NR",
+  "canton": "BE",
+  "cantonName": "Bern",
+  "party": "SP",
+  "faction": "S",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 10830,
+  "name": "Stettler-Riem Katja",
+  "council": "NR",
+  "canton": "BE",
+  "cantonName": "Bern",
+  "party": "SVP",
+  "faction": "V",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 14810,
+  "name": "Stämpfli Fabienne",
+  "council": "NR",
+  "canton": "BE",
+  "cantonName": "Bern",
+  "party": "glp",
+  "faction": "GL",
+  "stance": "signer",
+  "motions": [
+   "26.4656"
+  ]
+ },
+ {
+  "id": 4065,
+  "name": "Umbricht Pieren Nadja",
+  "council": "NR",
+  "canton": "BE",
+  "cantonName": "Bern",
+  "party": "SVP",
+  "faction": "V",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 10834,
+  "name": "Wandfluh Ernst",
+  "council": "NR",
+  "canton": "BE",
+  "cantonName": "Bern",
+  "party": "SVP",
+  "faction": "V",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 3912,
+  "name": "Wasserfallen Christian",
+  "council": "NR",
+  "canton": "BE",
+  "cantonName": "Bern",
+  "party": "FDP-Liberale",
+  "faction": "RL",
+  "stance": "signer",
+  "motions": [
+   "26.4658"
+  ]
+ },
+ {
+  "id": 10851,
+  "name": "Zryd Andrea",
+  "council": "NR",
+  "canton": "BE",
+  "cantonName": "Bern",
+  "party": "SP",
+  "faction": "S",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 10822,
+  "name": "Zybach Ursula",
+  "council": "NR",
+  "canton": "BE",
+  "cantonName": "Bern",
+  "party": "SP",
+  "faction": "S",
+  "stance": "signer",
+  "motions": [
+   "26.4657"
+  ]
+ },
+ {
+  "id": 17404,
+  "name": "de Meuron Andrea",
+  "council": "NR",
+  "canton": "BE",
+  "cantonName": "Bern",
+  "party": "GRÜNE",
+  "faction": "G",
+  "stance": "signer",
+  "motions": [
+   "26.4653"
+  ]
+ },
+ {
+  "id": 4172,
+  "name": "Salzmann Werner",
+  "council": "SR",
+  "canton": "BE",
+  "cantonName": "Bern",
+  "party": "SVP",
+  "faction": "V",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4224,
+  "name": "Wasserfallen Flavia",
+  "council": "SR",
+  "canton": "BE",
+  "cantonName": "Bern",
+  "party": "SP",
+  "faction": "S",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4315,
+  "name": "Brenzikofer Florence",
+  "council": "NR",
+  "canton": "BL",
+  "cantonName": "Basel-Landschaft",
+  "party": "GRÜNE",
+  "faction": "G",
+  "stance": "signer",
+  "motions": [
+   "26.4653"
+  ]
+ },
+ {
+  "id": 17201,
+  "name": "Locher Miriam",
+  "council": "NR",
+  "canton": "BL",
+  "cantonName": "Basel-Landschaft",
+  "party": "SP",
+  "faction": "S",
+  "stance": "signer",
+  "motions": [
+   "26.4657"
+  ]
+ },
+ {
+  "id": 4228,
+  "name": "Marti Samira",
+  "council": "NR",
+  "canton": "BL",
+  "cantonName": "Basel-Landschaft",
+  "party": "SP",
+  "faction": "S",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4060,
+  "name": "Schneeberger Daniela",
+  "council": "NR",
+  "canton": "BL",
+  "cantonName": "Basel-Landschaft",
+  "party": "FDP-Liberale",
+  "faction": "RL",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4040,
+  "name": "Schneider-Schneiter Elisabeth",
+  "council": "NR",
+  "canton": "BL",
+  "cantonName": "Basel-Landschaft",
+  "party": "M-E",
+  "faction": "M-E",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4173,
+  "name": "Sollberger Sandra",
+  "council": "NR",
+  "canton": "BL",
+  "cantonName": "Basel-Landschaft",
+  "party": "SVP",
+  "faction": "V",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4051,
+  "name": "de Courten Thomas",
+  "council": "NR",
+  "canton": "BL",
+  "cantonName": "Basel-Landschaft",
+  "party": "SVP",
+  "faction": "V",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 806,
+  "name": "Graf Maya",
+  "council": "SR",
+  "canton": "BL",
+  "cantonName": "Basel-Landschaft",
+  "party": "GRÜNE",
+  "faction": "G",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4184,
+  "name": "Arslan Sibel",
+  "council": "NR",
+  "canton": "BS",
+  "cantonName": "Basel-Stadt",
+  "party": "GRÜNE",
+  "faction": "G",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4252,
+  "name": "Christ Katja",
+  "council": "NR",
+  "canton": "BS",
+  "cantonName": "Basel-Stadt",
+  "party": "glp",
+  "faction": "GL",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4318,
+  "name": "Wyss Sarah",
+  "council": "NR",
+  "canton": "BS",
+  "cantonName": "Basel-Stadt",
+  "party": "SP",
+  "faction": "S",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4324,
+  "name": "von Falkenstein Patricia",
+  "council": "NR",
+  "canton": "BS",
+  "cantonName": "Basel-Stadt",
+  "party": "LDP",
+  "faction": "RL",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4239,
+  "name": "Herzog Eva",
+  "council": "SR",
+  "canton": "BS",
+  "cantonName": "Basel-Stadt",
+  "party": "SP",
+  "faction": "S",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4245,
+  "name": "Andrey Gerhard",
+  "council": "NR",
+  "canton": "FR",
+  "cantonName": "Freiburg",
+  "party": "GRÜNE",
+  "faction": "G",
+  "stance": "proposer",
+  "motions": [
+   "26.4653"
+  ]
+ },
+ {
+  "id": 4101,
+  "name": "Bulliard-Marbach Christine",
+  "council": "NR",
+  "canton": "FR",
+  "cantonName": "Freiburg",
+  "party": "M-E",
+  "faction": "M-E",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 10809,
+  "name": "Gobet Nadine",
+  "council": "NR",
+  "canton": "FR",
+  "cantonName": "Freiburg",
+  "party": "FDP-Liberale",
+  "faction": "RL",
+  "stance": "signer",
+  "motions": [
+   "26.4658"
+  ]
+ },
+ {
+  "id": 10836,
+  "name": "Kolly Nicolas",
+  "council": "NR",
+  "canton": "FR",
+  "cantonName": "Freiburg",
+  "party": "SVP",
+  "faction": "V",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4169,
+  "name": "Page Pierre-André",
+  "council": "NR",
+  "canton": "FR",
+  "cantonName": "Freiburg",
+  "party": "SVP",
+  "faction": "V",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4109,
+  "name": "Piller Carrard Valérie",
+  "council": "NR",
+  "canton": "FR",
+  "cantonName": "Freiburg",
+  "party": "SP",
+  "faction": "S",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4284,
+  "name": "Roth Pasquier Marie-France",
+  "council": "NR",
+  "canton": "FR",
+  "cantonName": "Freiburg",
+  "party": "M-E",
+  "faction": "M-E",
+  "stance": "signer",
+  "motions": [
+   "26.4654"
+  ]
+ },
+ {
+  "id": 4325,
+  "name": "Chassot Isabelle",
+  "council": "SR",
+  "canton": "FR",
+  "cantonName": "Freiburg",
+  "party": "M-E",
+  "faction": "M-E",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4306,
+  "name": "Gapany Johanna",
+  "council": "SR",
+  "canton": "FR",
+  "cantonName": "Freiburg",
+  "party": "FDP-Liberale",
+  "faction": "RL",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 10803,
+  "name": "Aellen Cyril",
+  "council": "NR",
+  "canton": "GE",
+  "cantonName": "Genf",
+  "party": "FDP-Liberale",
+  "faction": "RL",
+  "stance": "signer",
+  "motions": [
+   "26.4658"
+  ]
+ },
+ {
+  "id": 4090,
+  "name": "Amaudruz Céline",
+  "council": "NR",
+  "canton": "GE",
+  "cantonName": "Genf",
+  "party": "SVP",
+  "faction": "V",
+  "stance": "signer",
+  "motions": [
+   "26.4655"
+  ]
+ },
+ {
+  "id": 16109,
+  "name": "Berli Rudi",
+  "council": "NR",
+  "canton": "GE",
+  "cantonName": "Genf",
+  "party": "GRÜNE",
+  "faction": "G",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4334,
+  "name": "Bläsi Thomas",
+  "council": "NR",
+  "canton": "GE",
+  "cantonName": "Genf",
+  "party": "SVP",
+  "faction": "V",
+  "stance": "signer",
+  "motions": [
+   "26.4655"
+  ]
+ },
+ {
+  "id": 4255,
+  "name": "Dandrès Christian",
+  "council": "NR",
+  "canton": "GE",
+  "cantonName": "Genf",
+  "party": "SP",
+  "faction": "S",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4195,
+  "name": "Fehlmann Rielle Laurence",
+  "council": "NR",
+  "canton": "GE",
+  "cantonName": "Genf",
+  "party": "SP",
+  "faction": "S",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4137,
+  "name": "Golay Roger",
+  "council": "NR",
+  "canton": "GE",
+  "cantonName": "Genf",
+  "party": "MCG",
+  "faction": "V",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4272,
+  "name": "Klopfenstein Broggini Delphine",
+  "council": "NR",
+  "canton": "GE",
+  "cantonName": "Genf",
+  "party": "GRÜNE",
+  "faction": "G",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4275,
+  "name": "Maitre Vincent",
+  "council": "NR",
+  "canton": "GE",
+  "cantonName": "Genf",
+  "party": "M-E",
+  "faction": "M-E",
+  "stance": "signer",
+  "motions": [
+   "26.4654"
+  ]
+ },
+ {
+  "id": 10823,
+  "name": "Revaz Estelle",
+  "council": "NR",
+  "canton": "GE",
+  "cantonName": "Genf",
+  "party": "SP",
+  "faction": "S",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 11404,
+  "name": "Sormanni Daniel",
+  "council": "NR",
+  "canton": "GE",
+  "cantonName": "Genf",
+  "party": "MCG",
+  "faction": "V",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4256,
+  "name": "de Montmollin Simone",
+  "council": "NR",
+  "canton": "GE",
+  "cantonName": "Genf",
+  "party": "FDP-Liberale",
+  "faction": "RL",
+  "stance": "proposer",
+  "motions": [
+   "26.4658"
+  ]
+ },
+ {
+  "id": 10839,
+  "name": "Poggia Mauro",
+  "council": "SR",
+  "canton": "GE",
+  "cantonName": "Genf",
+  "party": "MCG",
+  "faction": "V",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 1120,
+  "name": "Sommaruga Carlo",
+  "council": "SR",
+  "canton": "GE",
+  "cantonName": "Genf",
+  "party": "SP",
+  "faction": "S",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 10841,
+  "name": "Schnyder Markus",
+  "council": "NR",
+  "canton": "GL",
+  "cantonName": "Glarus",
+  "party": "SVP",
+  "faction": "V",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 10802,
+  "name": "Mühlemann Benjamin",
+  "council": "SR",
+  "canton": "GL",
+  "cantonName": "Glarus",
+  "party": "FDP-Liberale",
+  "faction": "RL",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4244,
+  "name": "Zopfi Mathias",
+  "council": "SR",
+  "canton": "GL",
+  "cantonName": "Glarus",
+  "party": "GRÜNE",
+  "faction": "G",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4070,
+  "name": "Candinas Martin",
+  "council": "NR",
+  "canton": "GR",
+  "cantonName": "Graubünden",
+  "party": "M-E",
+  "faction": "M-E",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 10844,
+  "name": "Hug Roman",
+  "council": "NR",
+  "canton": "GR",
+  "cantonName": "Graubünden",
+  "party": "SVP",
+  "faction": "V",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4167,
+  "name": "Martullo-Blocher Magdalena",
+  "council": "NR",
+  "canton": "GR",
+  "cantonName": "Graubünden",
+  "party": "SVP",
+  "faction": "V",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4281,
+  "name": "Pult Jon",
+  "council": "NR",
+  "canton": "GR",
+  "cantonName": "Graubünden",
+  "party": "SP",
+  "faction": "S",
+  "stance": "signer",
+  "motions": [
+   "26.4657"
+  ]
+ },
+ {
+  "id": 18118,
+  "name": "Rathgeb Christian",
+  "council": "NR",
+  "canton": "GR",
+  "cantonName": "Graubünden",
+  "party": "FDP-Liberale",
+  "faction": "RL",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4055,
+  "name": "Engler Stefan",
+  "council": "SR",
+  "canton": "GR",
+  "cantonName": "Graubünden",
+  "party": "M-E",
+  "faction": "M-E",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4078,
+  "name": "Schmid Martin",
+  "council": "SR",
+  "canton": "GR",
+  "cantonName": "Graubünden",
+  "party": "FDP-Liberale",
+  "faction": "RL",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 16905,
+  "name": "Dobler Loïc",
+  "council": "NR",
+  "canton": "JU",
+  "cantonName": "Jura",
+  "party": "SP",
+  "faction": "S",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 10847,
+  "name": "Stettler Thomas",
+  "council": "NR",
+  "canton": "JU",
+  "cantonName": "Jura",
+  "party": "SVP",
+  "faction": "V",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4332,
+  "name": "Crevoisier Crelier Mathilde",
+  "council": "SR",
+  "canton": "JU",
+  "cantonName": "Jura",
+  "party": "SP",
+  "faction": "S",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4240,
+  "name": "Juillard Charles",
+  "council": "SR",
+  "canton": "JU",
+  "cantonName": "Jura",
+  "party": "M-E",
+  "faction": "M-E",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 10828,
+  "name": "Candan Hasan",
+  "council": "NR",
+  "canton": "LU",
+  "cantonName": "Luzern",
+  "party": "SP",
+  "faction": "S",
+  "stance": "signer",
+  "motions": [
+   "26.4657"
+  ]
+ },
+ {
+  "id": 4162,
+  "name": "Grüter Franz",
+  "council": "NR",
+  "canton": "LU",
+  "cantonName": "Luzern",
+  "party": "SVP",
+  "faction": "V",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 10814,
+  "name": "Kaufmann Pius",
+  "council": "NR",
+  "canton": "LU",
+  "cantonName": "Luzern",
+  "party": "M-E",
+  "faction": "M-E",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4097,
+  "name": "Müller Leo",
+  "council": "NR",
+  "canton": "LU",
+  "cantonName": "Luzern",
+  "party": "M-E",
+  "faction": "M-E",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 10821,
+  "name": "Roth David",
+  "council": "NR",
+  "canton": "LU",
+  "cantonName": "Luzern",
+  "party": "SP",
+  "faction": "S",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4124,
+  "name": "Schilliger Peter",
+  "council": "NR",
+  "canton": "LU",
+  "cantonName": "Luzern",
+  "party": "FDP-Liberale",
+  "faction": "RL",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 10849,
+  "name": "Thalmann-Bieri Vroni",
+  "council": "NR",
+  "canton": "LU",
+  "cantonName": "Luzern",
+  "party": "SVP",
+  "faction": "V",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4221,
+  "name": "Töngi Michael",
+  "council": "NR",
+  "canton": "LU",
+  "cantonName": "Luzern",
+  "party": "GRÜNE",
+  "faction": "G",
+  "stance": "signer",
+  "motions": [
+   "26.4653"
+  ]
+ },
+ {
+  "id": 4305,
+  "name": "Wismer-Felder Priska",
+  "council": "NR",
+  "canton": "LU",
+  "cantonName": "Luzern",
+  "party": "M-E",
+  "faction": "M-E",
+  "stance": "signer",
+  "motions": [
+   "26.4654"
+  ]
+ },
+ {
+  "id": 4181,
+  "name": "Gmür-Schönenberger Andrea",
+  "council": "SR",
+  "canton": "LU",
+  "cantonName": "Luzern",
+  "party": "M-E",
+  "faction": "M-E",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4207,
+  "name": "Müller Damian",
+  "council": "SR",
+  "canton": "LU",
+  "cantonName": "Luzern",
+  "party": "FDP-Liberale",
+  "faction": "RL",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 10850,
+  "name": "Calame Didier",
+  "council": "NR",
+  "canton": "NE",
+  "cantonName": "Neuenburg",
+  "party": "SVP",
+  "faction": "V",
+  "stance": "signer",
+  "motions": [
+   "26.4655"
+  ]
+ },
+ {
+  "id": 15304,
+  "name": "Chollet Clarence",
+  "council": "NR",
+  "canton": "NE",
+  "cantonName": "Neuenburg",
+  "party": "GRÜNE",
+  "faction": "G",
+  "stance": "signer",
+  "motions": [
+   "26.4653"
+  ]
+ },
+ {
+  "id": 4254,
+  "name": "Cottier Damien",
+  "council": "NR",
+  "canton": "NE",
+  "cantonName": "Neuenburg",
+  "party": "FDP-Liberale",
+  "faction": "RL",
+  "stance": "signer",
+  "motions": [
+   "26.4658"
+  ]
+ },
+ {
+  "id": 10829,
+  "name": "Docourt Martine",
+  "council": "NR",
+  "canton": "NE",
+  "cantonName": "Neuenburg",
+  "party": "SP",
+  "faction": "S",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4260,
+  "name": "Fivaz Fabien",
+  "council": "SR",
+  "canton": "NE",
+  "cantonName": "Neuenburg",
+  "party": "GRÜNE",
+  "faction": "G",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4270,
+  "name": "Hurni Baptiste",
+  "council": "SR",
+  "canton": "NE",
+  "cantonName": "Neuenburg",
+  "party": "SP",
+  "faction": "S",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 10815,
+  "name": "Durrer-Knobel Regina",
+  "council": "NR",
+  "canton": "NW",
+  "cantonName": "Nidwalden",
+  "party": "M-E",
+  "faction": "M-E",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4152,
+  "name": "Wicki Hans",
+  "council": "SR",
+  "canton": "NW",
+  "cantonName": "Nidwalden",
+  "party": "FDP-Liberale",
+  "faction": "RL",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4285,
+  "name": "Rüegger Monika",
+  "council": "NR",
+  "canton": "OW",
+  "cantonName": "Obwalden",
+  "party": "SVP",
+  "faction": "V",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4206,
+  "name": "Ettlin Erich",
+  "council": "SR",
+  "canton": "OW",
+  "cantonName": "Obwalden",
+  "party": "M-E",
+  "faction": "M-E",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 16902,
+  "name": "Bullakaj Arbër",
+  "council": "NR",
+  "canton": "SG",
+  "cantonName": "St. Gallen",
+  "party": "SP",
+  "faction": "S",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4025,
+  "name": "Büchel Roland Rino",
+  "council": "NR",
+  "canton": "SG",
+  "cantonName": "St. Gallen",
+  "party": "SVP",
+  "faction": "V",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4190,
+  "name": "Dobler Marcel",
+  "council": "NR",
+  "canton": "SG",
+  "cantonName": "St. Gallen",
+  "party": "FDP-Liberale",
+  "faction": "RL",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4229,
+  "name": "Egger Mike",
+  "council": "NR",
+  "canton": "SG",
+  "cantonName": "St. Gallen",
+  "party": "SVP",
+  "faction": "V",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 10848,
+  "name": "Gartmann Walter",
+  "council": "NR",
+  "canton": "SG",
+  "cantonName": "St. Gallen",
+  "party": "SVP",
+  "faction": "V",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4121,
+  "name": "Gysi Barbara",
+  "council": "NR",
+  "canton": "SG",
+  "cantonName": "St. Gallen",
+  "party": "SP",
+  "faction": "S",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4335,
+  "name": "Götte Michael",
+  "council": "NR",
+  "canton": "SG",
+  "cantonName": "St. Gallen",
+  "party": "SVP",
+  "faction": "V",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4222,
+  "name": "Paganini Nicolò",
+  "council": "NR",
+  "canton": "SG",
+  "cantonName": "St. Gallen",
+  "party": "M-E",
+  "faction": "M-E",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 3901,
+  "name": "Reimann Lukas",
+  "council": "NR",
+  "canton": "SG",
+  "cantonName": "St. Gallen",
+  "party": "SVP",
+  "faction": "V",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4052,
+  "name": "Ritter Markus",
+  "council": "NR",
+  "canton": "SG",
+  "cantonName": "St. Gallen",
+  "party": "M-E",
+  "faction": "M-E",
+  "stance": "signer",
+  "motions": [
+   "26.4654"
+  ]
+ },
+ {
+  "id": 4286,
+  "name": "Ryser Franziska",
+  "council": "NR",
+  "canton": "SG",
+  "cantonName": "St. Gallen",
+  "party": "GRÜNE",
+  "faction": "G",
+  "stance": "signer",
+  "motions": [
+   "26.4653"
+  ]
+ },
+ {
+  "id": 4296,
+  "name": "Vincenz-Stauffacher Susanne",
+  "council": "NR",
+  "canton": "SG",
+  "cantonName": "St. Gallen",
+  "party": "FDP-Liberale",
+  "faction": "RL",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4261,
+  "name": "Friedli Esther",
+  "council": "SR",
+  "canton": "SG",
+  "cantonName": "St. Gallen",
+  "party": "SVP",
+  "faction": "V",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4237,
+  "name": "Würth Benedikt",
+  "council": "SR",
+  "canton": "SG",
+  "cantonName": "St. Gallen",
+  "party": "M-E",
+  "faction": "M-E",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 14105,
+  "name": "De Ventura Linda",
+  "council": "NR",
+  "canton": "SH",
+  "cantonName": "Schaffhausen",
+  "party": "SP",
+  "faction": "S",
+  "stance": "signer",
+  "motions": [
+   "26.4657"
+  ]
+ },
+ {
+  "id": 3890,
+  "name": "Hurter Thomas",
+  "council": "NR",
+  "canton": "SH",
+  "cantonName": "Schaffhausen",
+  "party": "SVP",
+  "faction": "V",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 15601,
+  "name": "Brüngger Severin",
+  "council": "SR",
+  "canton": "SH",
+  "cantonName": "Schaffhausen",
+  "party": "FDP-Liberale",
+  "faction": "RL",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 825,
+  "name": "Germann Hannes",
+  "council": "SR",
+  "canton": "SH",
+  "cantonName": "Schaffhausen",
+  "party": "SVP",
+  "faction": "V",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 16804,
+  "name": "Gantenbein Laura",
+  "council": "NR",
+  "canton": "SO",
+  "cantonName": "Solothurn",
+  "party": "GRÜNE",
+  "faction": "G",
+  "stance": "signer",
+  "motions": [
+   "26.4653"
+  ]
+ },
+ {
+  "id": 4164,
+  "name": "Imark Christian",
+  "council": "NR",
+  "canton": "SO",
+  "cantonName": "Solothurn",
+  "party": "SVP",
+  "faction": "V",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 10810,
+  "name": "Michel Simon",
+  "council": "NR",
+  "canton": "SO",
+  "cantonName": "Solothurn",
+  "party": "FDP-Liberale",
+  "faction": "RL",
+  "stance": "signer",
+  "motions": [
+   "26.4658"
+  ]
+ },
+ {
+  "id": 4063,
+  "name": "Müller-Altermatt Stefan",
+  "council": "NR",
+  "canton": "SO",
+  "cantonName": "Solothurn",
+  "party": "M-E",
+  "faction": "M-E",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 11506,
+  "name": "Rumy Farah",
+  "council": "NR",
+  "canton": "SO",
+  "cantonName": "Solothurn",
+  "party": "SP",
+  "faction": "S",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 10846,
+  "name": "Wyssmann Rémy",
+  "council": "NR",
+  "canton": "SO",
+  "cantonName": "Solothurn",
+  "party": "SVP",
+  "faction": "V",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 3871,
+  "name": "Bischof Pirmin",
+  "council": "SR",
+  "canton": "SO",
+  "cantonName": "Solothurn",
+  "party": "M-E",
+  "faction": "M-E",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4283,
+  "name": "Roth Franziska",
+  "council": "SR",
+  "canton": "SO",
+  "cantonName": "Solothurn",
+  "party": "SP",
+  "faction": "S",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 10816,
+  "name": "Blunschy Dominik",
+  "council": "NR",
+  "canton": "SZ",
+  "cantonName": "Schwyz",
+  "party": "M-E",
+  "faction": "M-E",
+  "stance": "signer",
+  "motions": [
+   "26.4654"
+  ]
+ },
+ {
+  "id": 10845,
+  "name": "Bürgi Roman",
+  "council": "NR",
+  "canton": "SZ",
+  "cantonName": "Schwyz",
+  "party": "SVP",
+  "faction": "V",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4160,
+  "name": "Dettling Marcel",
+  "council": "NR",
+  "canton": "SZ",
+  "cantonName": "Schwyz",
+  "party": "SVP",
+  "faction": "V",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 10808,
+  "name": "Theiler Heinz",
+  "council": "NR",
+  "canton": "SZ",
+  "cantonName": "Schwyz",
+  "party": "FDP-Liberale",
+  "faction": "RL",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4116,
+  "name": "Gössi Petra",
+  "council": "SR",
+  "canton": "SZ",
+  "cantonName": "Schwyz",
+  "party": "FDP-Liberale",
+  "faction": "RL",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 1159,
+  "name": "Schwander Pirmin",
+  "council": "SR",
+  "canton": "SZ",
+  "cantonName": "Schwyz",
+  "party": "SVP",
+  "faction": "V",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4216,
+  "name": "Gutjahr Diana",
+  "council": "NR",
+  "canton": "TG",
+  "cantonName": "Thurgau",
+  "party": "SVP",
+  "faction": "V",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4118,
+  "name": "Lohr Christian",
+  "council": "NR",
+  "canton": "TG",
+  "cantonName": "Thurgau",
+  "party": "M-E",
+  "faction": "M-E",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 10826,
+  "name": "Schläfli Nina",
+  "council": "NR",
+  "canton": "TG",
+  "cantonName": "Thurgau",
+  "party": "SP",
+  "faction": "S",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 10843,
+  "name": "Schmid Pascal",
+  "council": "NR",
+  "canton": "TG",
+  "cantonName": "Thurgau",
+  "party": "SVP",
+  "faction": "V",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4293,
+  "name": "Strupler Manuel",
+  "council": "NR",
+  "canton": "TG",
+  "cantonName": "Thurgau",
+  "party": "SVP",
+  "faction": "V",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 10806,
+  "name": "Vietze Kris",
+  "council": "NR",
+  "canton": "TG",
+  "cantonName": "Thurgau",
+  "party": "FDP-Liberale",
+  "faction": "RL",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 1106,
+  "name": "Häberli-Koller Brigitte",
+  "council": "SR",
+  "canton": "TG",
+  "cantonName": "Thurgau",
+  "party": "M-E",
+  "faction": "M-E",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4241,
+  "name": "Stark Jakob",
+  "council": "SR",
+  "canton": "TG",
+  "cantonName": "Thurgau",
+  "party": "SVP",
+  "faction": "V",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4259,
+  "name": "Farinelli Alex",
+  "council": "NR",
+  "canton": "TI",
+  "cantonName": "Tessin",
+  "party": "FDP-Liberale",
+  "faction": "RL",
+  "stance": "signer",
+  "motions": [
+   "26.4658"
+  ]
+ },
+ {
+  "id": 11505,
+  "name": "Fonio Giorgio",
+  "council": "NR",
+  "canton": "TI",
+  "cantonName": "Tessin",
+  "party": "M-E",
+  "faction": "M-E",
+  "stance": "signer",
+  "motions": [
+   "26.4654"
+  ]
+ },
+ {
+  "id": 10807,
+  "name": "Gianini Simone",
+  "council": "NR",
+  "canton": "TI",
+  "cantonName": "Tessin",
+  "party": "FDP-Liberale",
+  "faction": "RL",
+  "stance": "signer",
+  "motions": [
+   "26.4658"
+  ]
+ },
+ {
+  "id": 4268,
+  "name": "Gysin Greta",
+  "council": "NR",
+  "canton": "TI",
+  "cantonName": "Tessin",
+  "party": "GRÜNE",
+  "faction": "G",
+  "stance": "signer",
+  "motions": [
+   "26.4653"
+  ]
+ },
+ {
+  "id": 10842,
+  "name": "Pamini Paolo",
+  "council": "NR",
+  "canton": "TI",
+  "cantonName": "Tessin",
+  "party": "SVP",
+  "faction": "V",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4046,
+  "name": "Quadri Lorenzo",
+  "council": "NR",
+  "canton": "TI",
+  "cantonName": "Tessin",
+  "party": "Lega",
+  "faction": "V",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 18110,
+  "name": "Soldati Roberta",
+  "council": "NR",
+  "canton": "TI",
+  "cantonName": "Tessin",
+  "party": "SVP",
+  "faction": "V",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4312,
+  "name": "Storni Bruno",
+  "council": "NR",
+  "canton": "TI",
+  "cantonName": "Tessin",
+  "party": "SP",
+  "faction": "S",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4159,
+  "name": "Chiesa Marco",
+  "council": "SR",
+  "canton": "TI",
+  "cantonName": "Tessin",
+  "party": "SVP",
+  "faction": "V",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4072,
+  "name": "Regazzi Fabio",
+  "council": "SR",
+  "canton": "TI",
+  "cantonName": "Tessin",
+  "party": "M-E",
+  "faction": "M-E",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4292,
+  "name": "Stadler Simon",
+  "council": "NR",
+  "canton": "UR",
+  "cantonName": "Uri",
+  "party": "M-E",
+  "faction": "M-E",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4151,
+  "name": "Dittli Josef",
+  "council": "SR",
+  "canton": "UR",
+  "cantonName": "Uri",
+  "party": "FDP-Liberale",
+  "faction": "RL",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4243,
+  "name": "Z'graggen Heidi",
+  "council": "SR",
+  "canton": "UR",
+  "cantonName": "Uri",
+  "party": "M-E",
+  "faction": "M-E",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4213,
+  "name": "Bendahan Samuel",
+  "council": "NR",
+  "canton": "VD",
+  "cantonName": "Waadt",
+  "party": "SP",
+  "faction": "S",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4156,
+  "name": "Buffat Michaël",
+  "council": "NR",
+  "canton": "VD",
+  "cantonName": "Waadt",
+  "party": "SVP",
+  "faction": "FRAKTIONSLOS",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 10817,
+  "name": "Chappuis Isabelle",
+  "council": "NR",
+  "canton": "VD",
+  "cantonName": "Waadt",
+  "party": "M-E",
+  "faction": "M-E",
+  "stance": "proposer",
+  "motions": [
+   "26.4654"
+  ]
+ },
+ {
+  "id": 4219,
+  "name": "Crottaz Brigitte",
+  "council": "NR",
+  "canton": "VD",
+  "cantonName": "Waadt",
+  "party": "SP",
+  "faction": "S",
+  "stance": "signer",
+  "motions": [
+   "26.4657"
+  ]
+ },
+ {
+  "id": 4077,
+  "name": "Feller Olivier",
+  "council": "NR",
+  "canton": "VD",
+  "cantonName": "Waadt",
+  "party": "FDP-Liberale",
+  "faction": "RL",
+  "stance": "signer",
+  "motions": [
+   "26.4658"
+  ]
+ },
+ {
+  "id": 10835,
+  "name": "Freymond Sylvain",
+  "council": "NR",
+  "canton": "VD",
+  "cantonName": "Waadt",
+  "party": "SVP",
+  "faction": "V",
+  "stance": "proposer",
+  "motions": [
+   "26.4655"
+  ]
+ },
+ {
+  "id": 15004,
+  "name": "Gaillard Benoît",
+  "council": "NR",
+  "canton": "VD",
+  "cantonName": "Waadt",
+  "party": "SP",
+  "faction": "S",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 10820,
+  "name": "Jaccoud Jessica",
+  "council": "NR",
+  "canton": "VD",
+  "cantonName": "Waadt",
+  "party": "SP",
+  "faction": "S",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4327,
+  "name": "Mahaim Raphaël",
+  "council": "NR",
+  "canton": "VD",
+  "cantonName": "Waadt",
+  "party": "GRÜNE",
+  "faction": "G",
+  "stance": "signer",
+  "motions": [
+   "26.4653"
+  ]
+ },
+ {
+  "id": 4278,
+  "name": "Michaud Gigon Sophie",
+  "council": "NR",
+  "canton": "VD",
+  "cantonName": "Waadt",
+  "party": "GRÜNE",
+  "faction": "G",
+  "stance": "signer",
+  "motions": [
+   "26.4653"
+  ]
+ },
+ {
+  "id": 4168,
+  "name": "Nicolet Jacques",
+  "council": "NR",
+  "canton": "VD",
+  "cantonName": "Waadt",
+  "party": "SVP",
+  "faction": "V",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 10840,
+  "name": "Pahud Yvan",
+  "council": "NR",
+  "canton": "VD",
+  "cantonName": "Waadt",
+  "party": "SVP",
+  "faction": "V",
+  "stance": "signer",
+  "motions": [
+   "26.4655"
+  ]
+ },
+ {
+  "id": 4280,
+  "name": "Porchet Léonore",
+  "council": "NR",
+  "canton": "VD",
+  "cantonName": "Waadt",
+  "party": "GRÜNE",
+  "faction": "G",
+  "stance": "signer",
+  "motions": [
+   "26.4653"
+  ]
+ },
+ {
+  "id": 4329,
+  "name": "Ruch Daniel",
+  "council": "NR",
+  "canton": "VD",
+  "cantonName": "Waadt",
+  "party": "FDP-Liberale",
+  "faction": "RL",
+  "stance": "signer",
+  "motions": [
+   "26.4658"
+  ]
+ },
+ {
+  "id": 10827,
+  "name": "Tschopp Jean",
+  "council": "NR",
+  "canton": "VD",
+  "cantonName": "Waadt",
+  "party": "SP",
+  "faction": "S",
+  "stance": "signer",
+  "motions": [
+   "26.4657"
+  ]
+ },
+ {
+  "id": 10825,
+  "name": "Tuosto Brenda",
+  "council": "NR",
+  "canton": "VD",
+  "cantonName": "Waadt",
+  "party": "SP",
+  "faction": "S",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4323,
+  "name": "Weber Céline",
+  "council": "NR",
+  "canton": "VD",
+  "cantonName": "Waadt",
+  "party": "glp",
+  "faction": "GL",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4194,
+  "name": "Wehrli Laurent",
+  "council": "NR",
+  "canton": "VD",
+  "cantonName": "Waadt",
+  "party": "FDP-Liberale",
+  "faction": "RL",
+  "stance": "signer",
+  "motions": [
+   "26.4658"
+  ]
+ },
+ {
+  "id": 4257,
+  "name": "de Quattro Jacqueline",
+  "council": "NR",
+  "canton": "VD",
+  "cantonName": "Waadt",
+  "party": "FDP-Liberale",
+  "faction": "RL",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 10805,
+  "name": "Broulis Pascal",
+  "council": "SR",
+  "canton": "VD",
+  "cantonName": "Waadt",
+  "party": "FDP-Liberale",
+  "faction": "RL",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 491,
+  "name": "Maillard Pierre-Yves",
+  "council": "SR",
+  "canton": "VD",
+  "cantonName": "Waadt",
+  "party": "SP",
+  "faction": "S",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4154,
+  "name": "Addor Jean-Luc",
+  "council": "NR",
+  "canton": "VS",
+  "cantonName": "Wallis",
+  "party": "SVP",
+  "faction": "V",
+  "stance": "signer",
+  "motions": [
+   "26.4655"
+  ]
+ },
+ {
+  "id": 4320,
+  "name": "Amoos Emmanuel",
+  "council": "NR",
+  "canton": "VS",
+  "cantonName": "Wallis",
+  "party": "SP",
+  "faction": "S",
+  "stance": "signer",
+  "motions": [
+   "26.4657"
+  ]
+ },
+ {
+  "id": 4230,
+  "name": "Bregy Philipp Matthias",
+  "council": "NR",
+  "canton": "VS",
+  "cantonName": "Wallis",
+  "party": "M-E",
+  "faction": "M-E",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4253,
+  "name": "Clivaz Christophe",
+  "council": "NR",
+  "canton": "VS",
+  "cantonName": "Wallis",
+  "party": "GRÜNE",
+  "faction": "G",
+  "stance": "signer",
+  "motions": [
+   "26.4653"
+  ]
+ },
+ {
+  "id": 4319,
+  "name": "Graber Michael",
+  "council": "NR",
+  "canton": "VS",
+  "cantonName": "Wallis",
+  "party": "SVP",
+  "faction": "V",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4271,
+  "name": "Kamerzin Sidney",
+  "council": "NR",
+  "canton": "VS",
+  "cantonName": "Wallis",
+  "party": "M-E",
+  "faction": "M-E",
+  "stance": "signer",
+  "motions": [
+   "26.4654"
+  ]
+ },
+ {
+  "id": 4193,
+  "name": "Nantermod Philippe",
+  "council": "NR",
+  "canton": "VS",
+  "cantonName": "Wallis",
+  "party": "FDP-Liberale",
+  "faction": "RL",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4220,
+  "name": "Roduit Benjamin",
+  "council": "NR",
+  "canton": "VS",
+  "cantonName": "Wallis",
+  "party": "M-E",
+  "faction": "M-E",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4303,
+  "name": "Maret Marianne",
+  "council": "SR",
+  "canton": "VS",
+  "cantonName": "Wallis",
+  "party": "M-E",
+  "faction": "M-E",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4204,
+  "name": "Rieder Beat",
+  "council": "SR",
+  "canton": "VS",
+  "cantonName": "Wallis",
+  "party": "M-E",
+  "faction": "M-E",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4053,
+  "name": "Aeschi Thomas",
+  "council": "NR",
+  "canton": "ZG",
+  "cantonName": "Zug",
+  "party": "SVP",
+  "faction": "V",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 1109,
+  "name": "Pfister Gerhard",
+  "council": "NR",
+  "canton": "ZG",
+  "cantonName": "Zug",
+  "party": "M-E",
+  "faction": "M-E",
+  "stance": "signer",
+  "motions": [
+   "26.4654"
+  ]
+ },
+ {
+  "id": 4298,
+  "name": "Weichelt Manuela",
+  "council": "NR",
+  "canton": "ZG",
+  "cantonName": "Zug",
+  "party": "Al",
+  "faction": "G",
+  "stance": "signer",
+  "motions": [
+   "26.4653"
+  ]
+ },
+ {
+  "id": 4153,
+  "name": "Hegglin Peter",
+  "council": "SR",
+  "canton": "ZG",
+  "cantonName": "Zug",
+  "party": "M-E",
+  "faction": "M-E",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4309,
+  "name": "Michel Matthias",
+  "council": "SR",
+  "canton": "ZG",
+  "cantonName": "Zug",
+  "party": "FDP-Liberale",
+  "faction": "RL",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 10812,
+  "name": "Alijaj Islam",
+  "council": "NR",
+  "canton": "ZH",
+  "cantonName": "Zürich",
+  "party": "SP",
+  "faction": "S",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4058,
+  "name": "Badran Jacqueline",
+  "council": "NR",
+  "canton": "ZH",
+  "cantonName": "Zürich",
+  "party": "SP",
+  "faction": "S",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 10804,
+  "name": "Balmer Bettina",
+  "council": "NR",
+  "canton": "ZH",
+  "cantonName": "Zürich",
+  "party": "FDP-Liberale",
+  "faction": "RL",
+  "stance": "signer",
+  "motions": [
+   "26.4658"
+  ]
+ },
+ {
+  "id": 10818,
+  "name": "Barandun Nicole",
+  "council": "NR",
+  "canton": "ZH",
+  "cantonName": "Zürich",
+  "party": "M-E",
+  "faction": "M-E",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 1138,
+  "name": "Bäumle Martin",
+  "council": "NR",
+  "canton": "ZH",
+  "cantonName": "Zürich",
+  "party": "glp",
+  "faction": "GL",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 10819,
+  "name": "Bürgin Yvonne",
+  "council": "NR",
+  "canton": "ZH",
+  "cantonName": "Zürich",
+  "party": "M-E",
+  "faction": "M-E",
+  "stance": "signer",
+  "motions": [
+   "26.4654"
+  ]
+ },
+ {
+  "id": 17301,
+  "name": "Dünki-Bättig Michèle",
+  "council": "NR",
+  "canton": "ZH",
+  "cantonName": "Zürich",
+  "party": "SP",
+  "faction": "S",
+  "stance": "signer",
+  "motions": [
+   "26.4657"
+  ]
+ },
+ {
+  "id": 10833,
+  "name": "Fehr Düsel Nina",
+  "council": "NR",
+  "canton": "ZH",
+  "cantonName": "Zürich",
+  "party": "SVP",
+  "faction": "V",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4326,
+  "name": "Fischer Benjamin",
+  "council": "NR",
+  "canton": "ZH",
+  "cantonName": "Zürich",
+  "party": "SVP",
+  "faction": "V",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4267,
+  "name": "Gredig Corina",
+  "council": "NR",
+  "canton": "ZH",
+  "cantonName": "Zürich",
+  "party": "glp",
+  "faction": "GL",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4214,
+  "name": "Gugger Niklaus-Samuel",
+  "council": "NR",
+  "canton": "ZH",
+  "cantonName": "Zürich",
+  "party": "EVP",
+  "faction": "M-E",
+  "stance": "signer",
+  "motions": [
+   "26.4654"
+  ]
+ },
+ {
+  "id": 4236,
+  "name": "Haab Martin",
+  "council": "NR",
+  "canton": "ZH",
+  "cantonName": "Zürich",
+  "party": "SVP",
+  "faction": "V",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 11507,
+  "name": "Hässig Patrick",
+  "council": "NR",
+  "canton": "ZH",
+  "cantonName": "Zürich",
+  "party": "glp",
+  "faction": "GL",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 10831,
+  "name": "Hübscher Martin",
+  "council": "NR",
+  "canton": "ZH",
+  "cantonName": "Zürich",
+  "party": "SVP",
+  "faction": "V",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4225,
+  "name": "Kutter Philipp",
+  "council": "NR",
+  "canton": "ZH",
+  "cantonName": "Zürich",
+  "party": "M-E",
+  "faction": "M-E",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4197,
+  "name": "Marti Min Li",
+  "council": "NR",
+  "canton": "ZH",
+  "cantonName": "Zürich",
+  "party": "SP",
+  "faction": "S",
+  "stance": "proposer",
+  "motions": [
+   "26.4657"
+  ]
+ },
+ {
+  "id": 4144,
+  "name": "Matter Thomas",
+  "council": "NR",
+  "canton": "ZH",
+  "cantonName": "Zürich",
+  "party": "SVP",
+  "faction": "V",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4198,
+  "name": "Meyer Mattea",
+  "council": "NR",
+  "canton": "ZH",
+  "cantonName": "Zürich",
+  "party": "SP",
+  "faction": "S",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4223,
+  "name": "Molina Fabian",
+  "council": "NR",
+  "canton": "ZH",
+  "cantonName": "Zürich",
+  "party": "SP",
+  "faction": "S",
+  "stance": "signer",
+  "motions": [
+   "26.4657"
+  ]
+ },
+ {
+  "id": 4141,
+  "name": "Portmann Hans-Peter",
+  "council": "NR",
+  "canton": "ZH",
+  "cantonName": "Zürich",
+  "party": "FDP-Liberale",
+  "faction": "RL",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 3999,
+  "name": "Prelicz-Huber Katharina",
+  "council": "NR",
+  "canton": "ZH",
+  "cantonName": "Zürich",
+  "party": "GRÜNE",
+  "faction": "G",
+  "stance": "signer",
+  "motions": [
+   "26.4653"
+  ]
+ },
+ {
+  "id": 10824,
+  "name": "Rosenwasser Anna",
+  "council": "NR",
+  "canton": "ZH",
+  "cantonName": "Zürich",
+  "party": "SP",
+  "faction": "S",
+  "stance": "signer",
+  "motions": [
+   "26.4657"
+  ]
+ },
+ {
+  "id": 4125,
+  "name": "Rutz Gregor",
+  "council": "NR",
+  "canton": "ZH",
+  "cantonName": "Zürich",
+  "party": "SVP",
+  "faction": "V",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4202,
+  "name": "Sauter Regine",
+  "council": "NR",
+  "canton": "ZH",
+  "cantonName": "Zürich",
+  "party": "FDP-Liberale",
+  "faction": "RL",
+  "stance": "signer",
+  "motions": [
+   "26.4658"
+  ]
+ },
+ {
+  "id": 4287,
+  "name": "Schaffner Barbara",
+  "council": "NR",
+  "canton": "ZH",
+  "cantonName": "Zürich",
+  "party": "glp",
+  "faction": "GL",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4288,
+  "name": "Schlatter Marionna",
+  "council": "NR",
+  "canton": "ZH",
+  "cantonName": "Zürich",
+  "party": "GRÜNE",
+  "faction": "G",
+  "stance": "signer",
+  "motions": [
+   "26.4653"
+  ]
+ },
+ {
+  "id": 4234,
+  "name": "Schläpfer Therese",
+  "council": "NR",
+  "canton": "ZH",
+  "cantonName": "Zürich",
+  "party": "SVP",
+  "faction": "V",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 17401,
+  "name": "Schmaltz Anna-Béatrice",
+  "council": "NR",
+  "canton": "ZH",
+  "cantonName": "Zürich",
+  "party": "GRÜNE",
+  "faction": "G",
+  "stance": "signer",
+  "motions": [
+   "26.4653"
+  ]
+ },
+ {
+  "id": 4289,
+  "name": "Schneider Meret",
+  "council": "NR",
+  "canton": "ZH",
+  "cantonName": "Zürich",
+  "party": "GRÜNE",
+  "faction": "G",
+  "stance": "signer",
+  "motions": [
+   "26.4653"
+  ]
+ },
+ {
+  "id": 4199,
+  "name": "Seiler Graf Priska",
+  "council": "NR",
+  "canton": "ZH",
+  "cantonName": "Zürich",
+  "party": "SP",
+  "faction": "S",
+  "stance": "signer",
+  "motions": [
+   "26.4657"
+  ]
+ },
+ {
+  "id": 4290,
+  "name": "Silberschmidt Andri",
+  "council": "NR",
+  "canton": "ZH",
+  "cantonName": "Zürich",
+  "party": "FDP-Liberale",
+  "faction": "RL",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4174,
+  "name": "Steinemann Barbara",
+  "council": "NR",
+  "canton": "ZH",
+  "cantonName": "Zürich",
+  "party": "SVP",
+  "faction": "V",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4175,
+  "name": "Tuena Mauro",
+  "council": "NR",
+  "canton": "ZH",
+  "cantonName": "Zürich",
+  "party": "SVP",
+  "faction": "V",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 10838,
+  "name": "Vontobel Erich",
+  "council": "NR",
+  "canton": "ZH",
+  "cantonName": "Zürich",
+  "party": "EDU",
+  "faction": "V",
+  "stance": "signer",
+  "motions": [
+   "26.4655"
+  ]
+ },
+ {
+  "id": 4177,
+  "name": "Walliser Bruno",
+  "council": "NR",
+  "canton": "ZH",
+  "cantonName": "Zürich",
+  "party": "SVP",
+  "faction": "V",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 4142,
+  "name": "Walti Beat",
+  "council": "NR",
+  "canton": "ZH",
+  "cantonName": "Zürich",
+  "party": "FDP-Liberale",
+  "faction": "RL",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 3891,
+  "name": "Jositsch Daniel",
+  "council": "SR",
+  "canton": "ZH",
+  "cantonName": "Zürich",
+  "party": "-",
+  "faction": "FRAKTIONSLOS",
+  "stance": "neutral",
+  "motions": []
+ },
+ {
+  "id": 3897,
+  "name": "Moser Tiana Angelina",
+  "council": "SR",
+  "canton": "ZH",
+  "cantonName": "Zürich",
+  "party": "glp",
+  "faction": "GL",
+  "stance": "neutral",
+  "motions": []
+ }
+]

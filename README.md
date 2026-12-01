@@ -1,0 +1,44 @@
+# Swiss AI Safety — National Overview
+
+A GitHub Pages site mapping which Swiss parliamentarians have signalled a stance on AI safety,
+modelled on the [ASVA National Overview](https://aisafetyvoteralliance.co.uk/overview).
+
+## How members are graded
+
+| Grade | Meaning | Source |
+| --- | --- | --- |
+| **Very good** | Proposed one of the motions | `author` role on a motion |
+| **Good** | Co-signed one of the motions | `cosign` role on a motion |
+| **Neutral** | No signal | everyone else |
+
+The motions are the six equivalent National Council motions **26.4653–26.4658**
+("Internationale KI-Sicherheit mit Schweizer Führungsanspruch gestalten"), including
+[26.4657](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264657).
+
+## The map
+
+- Each **canton** is shaded by the aggregate stance of its parliamentarians
+  (very good = 2, good = 1, neutral = 0; averaged over the canton's members).
+  Grey cantons have no signalled stance.
+- **Hovering (or tapping) a canton** lists its National Council and Council of States
+  members, each shown with a dot in their stance colour.
+
+## Data
+
+- `data/members.json` — all 246 active members of the 52nd legislative period with
+  canton, council, party and stance (from the parlament.ch Curia Vista web services).
+- `data/motions.json` — the six motions with their proposers and co-signers.
+- `data/cantons.geojson` — Swiss canton boundaries.
+- `src/fetch_data.py` — script that regenerates the member/motion data from
+  `ws-old.parlament.ch`.
+
+## Development
+
+Plain static site — no build step. Serve the repository root, e.g.:
+
+```sh
+python3 -m http.server 8000
+# open http://localhost:8000
+```
+
+GitHub Pages is served from the `main` branch root.

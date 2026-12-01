@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Swiss AI Safety — National Overview</title>
+  <meta name="description" content="Map of Swiss parliamentarians' stances on AI safety, based on signers and proposers of motions 26.4653–26.4658.">
+  <link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+  <header>
+    <h1>Swiss AI Safety — National Overview</h1>
+    <p class="subtitle">
+      Stances of all 246 members of the Swiss Federal Assembly on AI safety, based on the motions
+      <a href="https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264657">26.4653–26.4658</a>
+      “Internationale KI-Sicherheit mit Schweizer Führungsanspruch gestalten”.
+    </p>
+  </header>
+
+  <main>
+    <section class="layout">
+      <div class="map-wrap">
+        <svg id="map" viewBox="0 0 900 620" role="img" aria-label="Map of Switzerland coloured by AI-safety stance"></svg>
+        <div id="tooltip" class="tooltip hidden"></div>
+        <p class="hint">Hover or tap a canton to see its parliamentarians.</p>
+      </div>
+
+      <aside id="panel" class="panel">
+        <h2 id="panel-title">Select a canton</h2>
+        <div id="panel-body" class="panel-body">
+          <p class="muted">Hover over a canton on the map to list the National Council and Council of States members elected from that canton, coloured by their stance.</p>
+        </div>
+      </aside>
+    </section>
+
+    <section class="legend">
+      <h2>Grading scale</h2>
+      <ul>
+        <li><span class="dot dot-proposer"></span><strong>Very good</strong> — proposed one of the motions (Urheber/in)</li>
+        <li><span class="dot dot-signer"></span><strong>Good</strong> — co-signed one of the motions (Mitunterzeichnende/r)</li>
+        <li><span class="dot dot-neutral"></span><strong>Neutral</strong> — no signal either way</li>
+      </ul>
+      <p class="muted">Cantons are shaded by the aggregate stance of their parliamentarians
+        (average of very&nbsp;good&nbsp;=&nbsp;2, good&nbsp;=&nbsp;1, neutral&nbsp;=&nbsp;0). Grey means no member has signalled a stance.</p>
+    </section>
+
+    <section class="motions">
+      <h2>The motions</h2>
+      <p>Six equivalent motions with identical wording were tabled in the National Council on 2 October 2026.
+        The Federal Council has since recommended their adoption.</p>
+      <div id="motion-list" class="motion-list"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>
+      Data: <a href="https://www.parlament.ch">parlament.ch</a> (Curia Vista web services), 52nd legislative period, as of December 2026.
+      Map: canton boundaries (click_that_hood / swisstopo-derived). This is an independent civic-tech project, not affiliated with the Swiss Parliament.
+    </p>
+  </footer>
+
+  <script src="src/app.js"></script>
+</body>
+</html>
