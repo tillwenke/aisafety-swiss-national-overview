@@ -168,7 +168,8 @@ async function main() {
       return `<div class="motion-card">
         <a href="https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=${m.affairId}">${m.shortId}</a>
         — ${m.title}
-        <span class="who">Proposed by <b>${author ? author.name : "?"}</b> · ${cosigners.length} co-signers</span>
+        <span class="who">Proposed by <b>${author ? author.name : "?"}</b> · ${cosigners.length} co-signer${cosigners.length === 1 ? "" : "s"}</span>
+        ${m.outcome ? `<span class="status">${m.outcome.label}</span>` : ""}
       </div>`;
     })
     .join("");

@@ -27,6 +27,15 @@ header {
 header h1 { margin: 0 0 0.4rem; font-size: 1.7rem; }
 .subtitle { color: var(--muted); max-width: 70ch; margin: 0; }
 
+.outcome {
+  max-width: 70ch;
+  margin: 1rem 0 0;
+  padding: 0.7rem 0.95rem;
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  border-radius: 10px;
+}
+
 main { max-width: 1200px; margin: 0 auto; padding: 1rem 1.25rem 2rem; }
 
 .layout {
@@ -128,6 +137,8 @@ main { max-width: 1200px; margin: 0 auto; padding: 1rem 1.25rem 2rem; }
 .motion-card a:hover { text-decoration: underline; }
 .motion-card .who { display: block; margin-top: 0.3rem; }
 .motion-card .who b { font-weight: 600; }
+
+.motion-card .status { display: block; margin-top: 0.3rem; color: var(--proposer); font-weight: 600; }
 
 footer {
   max-width: 1200px;

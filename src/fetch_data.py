@@ -18,6 +18,16 @@ from concurrent.futures import ThreadPoolExecutor
 BASE = "https://ws-old.parlament.ch"
 MOTION_IDS = [20264653, 20264654, 20264655, 20264656, 20264657, 20264658]
 
+# Outcome in the National Council, from the Official Bulletin. All six motions
+# were adopted without a roll call, so there are no per-member votes to grade.
+OUTCOME = {
+    "council": "NR",
+    "date": "2026-12-18",
+    "result": "adopted",
+    "rollCall": False,
+    "label": "Adopted by the National Council, 18 December 2026 (no roll call)",
+}
+
 
 def get_json(url):
     req = urllib.request.Request(url, headers={"Accept": "application/json"})
@@ -65,6 +75,7 @@ def fetch_motions():
             "title": a.get("title", ""),
             "council": a["deposit"]["council"]["abbreviation"],
             "submitted": a["deposit"]["date"][:10],
+            "outcome": OUTCOME,
             "roles": roles,
         })
     return motions

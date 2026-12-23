@@ -15,6 +15,11 @@ The motions are the six equivalent National Council motions **26.4653–26.4658*
 ("Internationale KI-Sicherheit mit Schweizer Führungsanspruch gestalten"), including
 [26.4657](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264657).
 
+The National Council adopted all six on 18 December 2026 without a roll-call vote
+([Official Bulletin, 26.4657](https://www.parlament.ch/de/ratsbetrieb/amtliches-bulletin/amtliches-bulletin-die-verhandlungen?SubjectId=83853)),
+so no individual votes exist and the grades still rest on proposing and co-signing only.
+The motions now go to the Council of States.
+
 ## The map
 
 - Each **canton** is shaded by the aggregate stance of its parliamentarians
@@ -27,7 +32,7 @@ The motions are the six equivalent National Council motions **26.4653–26.4658*
 
 - `data/members.json` — all 246 active members of the 52nd legislative period with
   canton, council, party and stance (from the parlament.ch Curia Vista web services).
-- `data/motions.json` — the six motions with their proposers and co-signers.
+- `data/motions.json` — the six motions with their proposers, co-signers and outcome.
 - `data/cantons.geojson` — Swiss canton boundaries.
 - `src/fetch_data.py` — script that regenerates the member/motion data from
   `ws-old.parlament.ch`.
