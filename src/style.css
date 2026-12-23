@@ -114,18 +114,33 @@ main { max-width: 1200px; margin: 0 auto; padding: 1rem 1.25rem 2rem; }
 .stance-summary { font-size: 0.85rem; color: var(--muted); margin: 0 0 0.6rem; }
 .muted { color: var(--muted); }
 
-.legend, .motions {
+.legend, .members, .motions {
   background: var(--card);
   border: 1px solid var(--border);
   border-radius: 12px;
   padding: 1rem 1.25rem;
   margin-top: 1.25rem;
 }
-.legend h2, .motions h2 { margin-top: 0; font-size: 1.1rem; }
+.legend h2, .members h2, .motions h2 { margin-top: 0; font-size: 1.1rem; }
 .legend ul { list-style: none; padding: 0; margin: 0.5rem 0; }
 .legend li { display: flex; align-items: center; gap: 0.5rem; padding: 0.2rem 0; }
 
-.motion-list { display: grid; gap: 0.6rem; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); }
+.member-list { list-style: none; margin: 0; padding: 0; columns: 320px; column-gap: 1.5rem; }
+.member-list li {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  padding: 0.28rem 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.92rem;
+  break-inside: avoid;
+}
+.member-list .member-meta { display: block; }
+.stance-proposer, .stance-signer { color: var(--proposer); }
+.stance-proposer { font-weight: 600; }
+.stance-neutral { color: var(--muted); }
+
+.motion-list { display: grid; gap: 0.6rem; grid-template-columns: repeat(auto-fill, minmax(min(320px, 100%), 1fr)); }
 .motion-card {
   border: 1px solid var(--border);
   border-radius: 10px;

@@ -28,7 +28,7 @@ function aggregateColor(score, maxScore) {
 }
 
 async function loadJSON(url) {
-  const r = await fetch(url);
+  const r = await fetch(url, { cache: "no-cache" }); // revalidate, so data never lags the code
   if (!r.ok) throw new Error(`Failed to load ${url}: ${r.status}`);
   return r.json();
 }
@@ -151,13 +151,26 @@ async function main() {
       .map(
         (m) => `<li>
           <span class="dot ${STANCE_CLASS[m.stance]}" title="${STANCE_LABEL[m.stance]}"></span>
-          <span>${m.name}</span>
+          <span>${m.firstName} ${m.lastName}</span>
           <span class="member-meta">${m.council} · ${m.party || m.faction || ""}${m.motions.length ? " · " + m.motions.join(", ") : ""}</span>
         </li>`
       )
       .join("");
     panelBody.innerHTML = summary + `<ul>${items}</ul>`;
   }
+
+  // full A–Z list: always in the page, so the browser's Ctrl+F finds every name
+  document.getElementById("member-list").innerHTML = [...members]
+    .sort((a, b) => a.lastName.localeCompare(b.lastName, "de") || a.firstName.localeCompare(b.firstName, "de"))
+    .map(
+      (m) => `<li>
+        <span class="dot ${STANCE_CLASS[m.stance]}"></span>
+        <span>${m.firstName} <b>${m.lastName}</b> — <span class="stance stance-${m.stance}">${STANCE_LABEL[m.stance]}</span>
+          <span class="member-meta">${m.council} · ${m.canton} · ${m.party || m.faction || ""}${m.motions.length ? " · " + m.motions.join(", ") : ""}</span>
+        </span>
+      </li>`
+    )
+    .join("");
 
   // motions section
   const motionList = document.getElementById("motion-list");

@@ -2,6 +2,8 @@
  {
   "id": 11508,
   "name": "Bally Maya",
+  "firstName": "Maya",
+  "lastName": "Bally",
   "council": "NR",
   "canton": "AG",
   "cantonName": "Aargau",
@@ -15,6 +17,8 @@
  {
   "id": 10813,
   "name": "Brizzi Simona",
+  "firstName": "Simona",
+  "lastName": "Brizzi",
   "council": "NR",
   "canton": "AG",
   "cantonName": "Aargau",
@@ -28,6 +32,8 @@
  {
   "id": 4158,
   "name": "Burgherr Thomas",
+  "firstName": "Thomas",
+  "lastName": "Burgherr",
   "council": "NR",
   "canton": "AG",
   "cantonName": "Aargau",
@@ -39,6 +45,8 @@
  {
   "id": 4266,
   "name": "Giezendanner Benjamin",
+  "firstName": "Benjamin",
+  "lastName": "Giezendanner",
   "council": "NR",
   "canton": "AG",
   "cantonName": "Aargau",
@@ -50,6 +58,8 @@
  {
   "id": 4161,
   "name": "Glarner Andreas",
+  "firstName": "Andreas",
+  "lastName": "Glarner",
   "council": "NR",
   "canton": "AG",
   "cantonName": "Aargau",
@@ -61,6 +71,8 @@
  {
   "id": 14803,
   "name": "Glur Christian",
+  "firstName": "Christian",
+  "lastName": "Glur",
   "council": "NR",
   "canton": "AG",
   "cantonName": "Aargau",
@@ -74,6 +86,8 @@
  {
   "id": 4314,
   "name": "Heimgartner Stefanie",
+  "firstName": "Stefanie",
+  "lastName": "Heimgartner",
   "council": "NR",
   "canton": "AG",
   "cantonName": "Aargau",
@@ -85,6 +99,8 @@
  {
   "id": 4317,
   "name": "Huber Alois",
+  "firstName": "Alois",
+  "lastName": "Huber",
   "council": "NR",
   "canton": "AG",
   "cantonName": "Aargau",
@@ -96,6 +112,8 @@
  {
   "id": 4208,
   "name": "Jauslin Matthias Samuel",
+  "firstName": "Matthias Samuel",
+  "lastName": "Jauslin",
   "council": "NR",
   "canton": "AG",
   "cantonName": "Aargau",
@@ -109,6 +127,8 @@
  {
   "id": 4218,
   "name": "Kälin Irène",
+  "firstName": "Irène",
+  "lastName": "Kälin",
   "council": "NR",
   "canton": "AG",
   "cantonName": "Aargau",
@@ -120,6 +140,8 @@
  {
   "id": 4333,
   "name": "Meier Andreas",
+  "firstName": "Andreas",
+  "lastName": "Meier",
   "council": "NR",
   "canton": "AG",
   "cantonName": "Aargau",
@@ -133,6 +155,8 @@
  {
   "id": 17101,
   "name": "Portmann Barbara",
+  "firstName": "Barbara",
+  "lastName": "Portmann",
   "council": "NR",
   "canton": "AG",
   "cantonName": "Aargau",
@@ -144,6 +168,8 @@
  {
   "id": 10801,
   "name": "Riner Christoph",
+  "firstName": "Christoph",
+  "lastName": "Riner",
   "council": "NR",
   "canton": "AG",
   "cantonName": "Aargau",
@@ -155,6 +181,8 @@
  {
   "id": 4313,
   "name": "Riniker Maja",
+  "firstName": "Maja",
+  "lastName": "Riniker",
   "council": "NR",
   "canton": "AG",
   "cantonName": "Aargau",
@@ -166,6 +194,8 @@
  {
   "id": 4295,
   "name": "Suter Gabriela",
+  "firstName": "Gabriela",
+  "lastName": "Suter",
   "council": "NR",
   "canton": "AG",
   "cantonName": "Aargau",
@@ -179,6 +209,8 @@
  {
   "id": 4057,
   "name": "Wermuth Cédric",
+  "firstName": "Cédric",
+  "lastName": "Wermuth",
   "council": "NR",
   "canton": "AG",
   "cantonName": "Aargau",
@@ -192,6 +224,8 @@
  {
   "id": 4249,
   "name": "Binder-Keller Marianne",
+  "firstName": "Marianne",
+  "lastName": "Binder-Keller",
   "council": "SR",
   "canton": "AG",
   "cantonName": "Aargau",
@@ -203,6 +237,8 @@
  {
   "id": 4189,
   "name": "Burkart Thierry",
+  "firstName": "Thierry",
+  "lastName": "Burkart",
   "council": "SR",
   "canton": "AG",
   "cantonName": "Aargau",
@@ -214,6 +250,8 @@
  {
   "id": 4282,
   "name": "Rechsteiner Thomas",
+  "firstName": "Thomas",
+  "lastName": "Rechsteiner",
   "council": "NR",
   "canton": "AI",
   "cantonName": "Appenzell I.-Rh.",
@@ -225,6 +263,8 @@
  {
   "id": 4056,
   "name": "Fässler Daniel",
+  "firstName": "Daniel",
+  "lastName": "Fässler",
   "council": "SR",
   "canton": "AI",
   "cantonName": "Appenzell I.-Rh.",
@@ -236,6 +276,8 @@
  {
   "id": 16706,
   "name": "Bischof Edgar",
+  "firstName": "Edgar",
+  "lastName": "Bischof",
   "council": "NR",
   "canton": "AR",
   "cantonName": "Appenzell A.-Rh.",
@@ -247,6 +289,8 @@
  {
   "id": 4075,
   "name": "Caroni Andrea",
+  "firstName": "Andrea",
+  "lastName": "Caroni",
   "council": "SR",
   "canton": "AR",
   "cantonName": "Appenzell A.-Rh.",
@@ -258,6 +302,8 @@
  {
   "id": 4246,
   "name": "Badertscher Christine",
+  "firstName": "Christine",
+  "lastName": "Badertscher",
   "council": "NR",
   "canton": "BE",
   "cantonName": "Bern",
@@ -271,6 +317,8 @@
  {
   "id": 4247,
   "name": "Baumann Kilian",
+  "firstName": "Kilian",
+  "lastName": "Baumann",
   "council": "NR",
   "canton": "BE",
   "cantonName": "Bern",
@@ -284,6 +332,8 @@
  {
   "id": 4102,
   "name": "Bertschy Kathrin",
+  "firstName": "Kathrin",
+  "lastName": "Bertschy",
   "council": "NR",
   "canton": "BE",
   "cantonName": "Bern",
@@ -295,6 +345,8 @@
  {
   "id": 4157,
   "name": "Bühler Manfred",
+  "firstName": "Manfred",
+  "lastName": "Bühler",
   "council": "NR",
   "canton": "BE",
   "cantonName": "Bern",
@@ -306,6 +358,8 @@
  {
   "id": 4262,
   "name": "Funiciello Tamara",
+  "firstName": "Tamara",
+  "lastName": "Funiciello",
   "council": "NR",
   "canton": "BE",
   "cantonName": "Bern",
@@ -317,6 +371,8 @@
  {
   "id": 4263,
   "name": "Gafner Andreas",
+  "firstName": "Andreas",
+  "lastName": "Gafner",
   "council": "NR",
   "canton": "BE",
   "cantonName": "Bern",
@@ -328,6 +384,8 @@
  {
   "id": 4083,
   "name": "Grossen Jürg",
+  "firstName": "Jürg",
+  "lastName": "Grossen",
   "council": "NR",
   "canton": "BE",
   "cantonName": "Bern",
@@ -339,6 +397,8 @@
  {
   "id": 4310,
   "name": "Guggisberg Lars",
+  "firstName": "Lars",
+  "lastName": "Guggisberg",
   "council": "NR",
   "canton": "BE",
   "cantonName": "Bern",
@@ -350,6 +410,8 @@
  {
   "id": 4163,
   "name": "Hess Erich",
+  "firstName": "Erich",
+  "lastName": "Hess",
   "council": "NR",
   "canton": "BE",
   "cantonName": "Bern",
@@ -361,6 +423,8 @@
  {
   "id": 4094,
   "name": "Hess Lorenz",
+  "firstName": "Lorenz",
+  "lastName": "Hess",
   "council": "NR",
   "canton": "BE",
   "cantonName": "Bern",
@@ -374,6 +438,8 @@
  {
   "id": 4331,
   "name": "Jost Marc",
+  "firstName": "Marc",
+  "lastName": "Jost",
   "council": "NR",
   "canton": "BE",
   "cantonName": "Bern",
@@ -387,6 +453,8 @@
  {
   "id": 10832,
   "name": "Knutti Thomas",
+  "firstName": "Thomas",
+  "lastName": "Knutti",
   "council": "NR",
   "canton": "BE",
   "cantonName": "Bern",
@@ -398,6 +466,8 @@
  {
   "id": 4130,
   "name": "Masshardt Nadine",
+  "firstName": "Nadine",
+  "lastName": "Masshardt",
   "council": "NR",
   "canton": "BE",
   "cantonName": "Bern",
@@ -409,6 +479,8 @@
  {
   "id": 10811,
   "name": "Nause Reto",
+  "firstName": "Reto",
+  "lastName": "Nause",
   "council": "NR",
   "canton": "BE",
   "cantonName": "Bern",
@@ -422,6 +494,8 @@
  {
   "id": 10852,
   "name": "Rüegsegger Hans Jörg",
+  "firstName": "Hans Jörg",
+  "lastName": "Rüegsegger",
   "council": "NR",
   "canton": "BE",
   "cantonName": "Bern",
@@ -435,6 +509,8 @@
  {
   "id": 14809,
   "name": "Schmezer Ueli",
+  "firstName": "Ueli",
+  "lastName": "Schmezer",
   "council": "NR",
   "canton": "BE",
   "cantonName": "Bern",
@@ -446,6 +522,8 @@
  {
   "id": 10830,
   "name": "Stettler-Riem Katja",
+  "firstName": "Katja",
+  "lastName": "Stettler-Riem",
   "council": "NR",
   "canton": "BE",
   "cantonName": "Bern",
@@ -457,6 +535,8 @@
  {
   "id": 14810,
   "name": "Stämpfli Fabienne",
+  "firstName": "Fabienne",
+  "lastName": "Stämpfli",
   "council": "NR",
   "canton": "BE",
   "cantonName": "Bern",
@@ -470,6 +550,8 @@
  {
   "id": 4065,
   "name": "Umbricht Pieren Nadja",
+  "firstName": "Nadja",
+  "lastName": "Umbricht Pieren",
   "council": "NR",
   "canton": "BE",
   "cantonName": "Bern",
@@ -481,6 +563,8 @@
  {
   "id": 10834,
   "name": "Wandfluh Ernst",
+  "firstName": "Ernst",
+  "lastName": "Wandfluh",
   "council": "NR",
   "canton": "BE",
   "cantonName": "Bern",
@@ -492,6 +576,8 @@
  {
   "id": 3912,
   "name": "Wasserfallen Christian",
+  "firstName": "Christian",
+  "lastName": "Wasserfallen",
   "council": "NR",
   "canton": "BE",
   "cantonName": "Bern",
@@ -505,6 +591,8 @@
  {
   "id": 10851,
   "name": "Zryd Andrea",
+  "firstName": "Andrea",
+  "lastName": "Zryd",
   "council": "NR",
   "canton": "BE",
   "cantonName": "Bern",
@@ -516,6 +604,8 @@
  {
   "id": 10822,
   "name": "Zybach Ursula",
+  "firstName": "Ursula",
+  "lastName": "Zybach",
   "council": "NR",
   "canton": "BE",
   "cantonName": "Bern",
@@ -529,6 +619,8 @@
  {
   "id": 17404,
   "name": "de Meuron Andrea",
+  "firstName": "Andrea",
+  "lastName": "de Meuron",
   "council": "NR",
   "canton": "BE",
   "cantonName": "Bern",
@@ -542,6 +634,8 @@
  {
   "id": 4172,
   "name": "Salzmann Werner",
+  "firstName": "Werner",
+  "lastName": "Salzmann",
   "council": "SR",
   "canton": "BE",
   "cantonName": "Bern",
@@ -553,6 +647,8 @@
  {
   "id": 4224,
   "name": "Wasserfallen Flavia",
+  "firstName": "Flavia",
+  "lastName": "Wasserfallen",
   "council": "SR",
   "canton": "BE",
   "cantonName": "Bern",
@@ -564,6 +660,8 @@
  {
   "id": 4315,
   "name": "Brenzikofer Florence",
+  "firstName": "Florence",
+  "lastName": "Brenzikofer",
   "council": "NR",
   "canton": "BL",
   "cantonName": "Basel-Landschaft",
@@ -577,6 +675,8 @@
  {
   "id": 17201,
   "name": "Locher Miriam",
+  "firstName": "Miriam",
+  "lastName": "Locher",
   "council": "NR",
   "canton": "BL",
   "cantonName": "Basel-Landschaft",
@@ -590,6 +690,8 @@
  {
   "id": 4228,
   "name": "Marti Samira",
+  "firstName": "Samira",
+  "lastName": "Marti",
   "council": "NR",
   "canton": "BL",
   "cantonName": "Basel-Landschaft",
@@ -601,6 +703,8 @@
  {
   "id": 4060,
   "name": "Schneeberger Daniela",
+  "firstName": "Daniela",
+  "lastName": "Schneeberger",
   "council": "NR",
   "canton": "BL",
   "cantonName": "Basel-Landschaft",
@@ -612,6 +716,8 @@
  {
   "id": 4040,
   "name": "Schneider-Schneiter Elisabeth",
+  "firstName": "Elisabeth",
+  "lastName": "Schneider-Schneiter",
   "council": "NR",
   "canton": "BL",
   "cantonName": "Basel-Landschaft",
@@ -623,6 +729,8 @@
  {
   "id": 4173,
   "name": "Sollberger Sandra",
+  "firstName": "Sandra",
+  "lastName": "Sollberger",
   "council": "NR",
   "canton": "BL",
   "cantonName": "Basel-Landschaft",
@@ -634,6 +742,8 @@
  {
   "id": 4051,
   "name": "de Courten Thomas",
+  "firstName": "Thomas",
+  "lastName": "de Courten",
   "council": "NR",
   "canton": "BL",
   "cantonName": "Basel-Landschaft",
@@ -645,6 +755,8 @@
  {
   "id": 806,
   "name": "Graf Maya",
+  "firstName": "Maya",
+  "lastName": "Graf",
   "council": "SR",
   "canton": "BL",
   "cantonName": "Basel-Landschaft",
@@ -656,6 +768,8 @@
  {
   "id": 4184,
   "name": "Arslan Sibel",
+  "firstName": "Sibel",
+  "lastName": "Arslan",
   "council": "NR",
   "canton": "BS",
   "cantonName": "Basel-Stadt",
@@ -667,6 +781,8 @@
  {
   "id": 4252,
   "name": "Christ Katja",
+  "firstName": "Katja",
+  "lastName": "Christ",
   "council": "NR",
   "canton": "BS",
   "cantonName": "Basel-Stadt",
@@ -678,6 +794,8 @@
  {
   "id": 4318,
   "name": "Wyss Sarah",
+  "firstName": "Sarah",
+  "lastName": "Wyss",
   "council": "NR",
   "canton": "BS",
   "cantonName": "Basel-Stadt",
@@ -689,6 +807,8 @@
  {
   "id": 4324,
   "name": "von Falkenstein Patricia",
+  "firstName": "Patricia",
+  "lastName": "von Falkenstein",
   "council": "NR",
   "canton": "BS",
   "cantonName": "Basel-Stadt",
@@ -700,6 +820,8 @@
  {
   "id": 4239,
   "name": "Herzog Eva",
+  "firstName": "Eva",
+  "lastName": "Herzog",
   "council": "SR",
   "canton": "BS",
   "cantonName": "Basel-Stadt",
@@ -711,6 +833,8 @@
  {
   "id": 4245,
   "name": "Andrey Gerhard",
+  "firstName": "Gerhard",
+  "lastName": "Andrey",
   "council": "NR",
   "canton": "FR",
   "cantonName": "Freiburg",
@@ -724,6 +848,8 @@
  {
   "id": 4101,
   "name": "Bulliard-Marbach Christine",
+  "firstName": "Christine",
+  "lastName": "Bulliard-Marbach",
   "council": "NR",
   "canton": "FR",
   "cantonName": "Freiburg",
@@ -735,6 +861,8 @@
  {
   "id": 10809,
   "name": "Gobet Nadine",
+  "firstName": "Nadine",
+  "lastName": "Gobet",
   "council": "NR",
   "canton": "FR",
   "cantonName": "Freiburg",
@@ -748,6 +876,8 @@
  {
   "id": 10836,
   "name": "Kolly Nicolas",
+  "firstName": "Nicolas",
+  "lastName": "Kolly",
   "council": "NR",
   "canton": "FR",
   "cantonName": "Freiburg",
@@ -759,6 +889,8 @@
  {
   "id": 4169,
   "name": "Page Pierre-André",
+  "firstName": "Pierre-André",
+  "lastName": "Page",
   "council": "NR",
   "canton": "FR",
   "cantonName": "Freiburg",
@@ -770,6 +902,8 @@
  {
   "id": 4109,
   "name": "Piller Carrard Valérie",
+  "firstName": "Valérie",
+  "lastName": "Piller Carrard",
   "council": "NR",
   "canton": "FR",
   "cantonName": "Freiburg",
@@ -781,6 +915,8 @@
  {
   "id": 4284,
   "name": "Roth Pasquier Marie-France",
+  "firstName": "Marie-France",
+  "lastName": "Roth Pasquier",
   "council": "NR",
   "canton": "FR",
   "cantonName": "Freiburg",
@@ -794,6 +930,8 @@
  {
   "id": 4325,
   "name": "Chassot Isabelle",
+  "firstName": "Isabelle",
+  "lastName": "Chassot",
   "council": "SR",
   "canton": "FR",
   "cantonName": "Freiburg",
@@ -805,6 +943,8 @@
  {
   "id": 4306,
   "name": "Gapany Johanna",
+  "firstName": "Johanna",
+  "lastName": "Gapany",
   "council": "SR",
   "canton": "FR",
   "cantonName": "Freiburg",
@@ -816,6 +956,8 @@
  {
   "id": 10803,
   "name": "Aellen Cyril",
+  "firstName": "Cyril",
+  "lastName": "Aellen",
   "council": "NR",
   "canton": "GE",
   "cantonName": "Genf",
@@ -829,6 +971,8 @@
  {
   "id": 4090,
   "name": "Amaudruz Céline",
+  "firstName": "Céline",
+  "lastName": "Amaudruz",
   "council": "NR",
   "canton": "GE",
   "cantonName": "Genf",
@@ -842,6 +986,8 @@
  {
   "id": 16109,
   "name": "Berli Rudi",
+  "firstName": "Rudi",
+  "lastName": "Berli",
   "council": "NR",
   "canton": "GE",
   "cantonName": "Genf",
@@ -853,6 +999,8 @@
  {
   "id": 4334,
   "name": "Bläsi Thomas",
+  "firstName": "Thomas",
+  "lastName": "Bläsi",
   "council": "NR",
   "canton": "GE",
   "cantonName": "Genf",
@@ -866,6 +1014,8 @@
  {
   "id": 4255,
   "name": "Dandrès Christian",
+  "firstName": "Christian",
+  "lastName": "Dandrès",
   "council": "NR",
   "canton": "GE",
   "cantonName": "Genf",
@@ -877,6 +1027,8 @@
  {
   "id": 4195,
   "name": "Fehlmann Rielle Laurence",
+  "firstName": "Laurence",
+  "lastName": "Fehlmann Rielle",
   "council": "NR",
   "canton": "GE",
   "cantonName": "Genf",
@@ -888,6 +1040,8 @@
  {
   "id": 4137,
   "name": "Golay Roger",
+  "firstName": "Roger",
+  "lastName": "Golay",
   "council": "NR",
   "canton": "GE",
   "cantonName": "Genf",
@@ -899,6 +1053,8 @@
  {
   "id": 4272,
   "name": "Klopfenstein Broggini Delphine",
+  "firstName": "Delphine",
+  "lastName": "Klopfenstein Broggini",
   "council": "NR",
   "canton": "GE",
   "cantonName": "Genf",
@@ -910,6 +1066,8 @@
  {
   "id": 4275,
   "name": "Maitre Vincent",
+  "firstName": "Vincent",
+  "lastName": "Maitre",
   "council": "NR",
   "canton": "GE",
   "cantonName": "Genf",
@@ -923,6 +1081,8 @@
  {
   "id": 10823,
   "name": "Revaz Estelle",
+  "firstName": "Estelle",
+  "lastName": "Revaz",
   "council": "NR",
   "canton": "GE",
   "cantonName": "Genf",
@@ -934,6 +1094,8 @@
  {
   "id": 11404,
   "name": "Sormanni Daniel",
+  "firstName": "Daniel",
+  "lastName": "Sormanni",
   "council": "NR",
   "canton": "GE",
   "cantonName": "Genf",
@@ -945,6 +1107,8 @@
  {
   "id": 4256,
   "name": "de Montmollin Simone",
+  "firstName": "Simone",
+  "lastName": "de Montmollin",
   "council": "NR",
   "canton": "GE",
   "cantonName": "Genf",
@@ -958,6 +1122,8 @@
  {
   "id": 10839,
   "name": "Poggia Mauro",
+  "firstName": "Mauro",
+  "lastName": "Poggia",
   "council": "SR",
   "canton": "GE",
   "cantonName": "Genf",
@@ -969,6 +1135,8 @@
  {
   "id": 1120,
   "name": "Sommaruga Carlo",
+  "firstName": "Carlo",
+  "lastName": "Sommaruga",
   "council": "SR",
   "canton": "GE",
   "cantonName": "Genf",
@@ -980,6 +1148,8 @@
  {
   "id": 10841,
   "name": "Schnyder Markus",
+  "firstName": "Markus",
+  "lastName": "Schnyder",
   "council": "NR",
   "canton": "GL",
   "cantonName": "Glarus",
@@ -991,6 +1161,8 @@
  {
   "id": 10802,
   "name": "Mühlemann Benjamin",
+  "firstName": "Benjamin",
+  "lastName": "Mühlemann",
   "council": "SR",
   "canton": "GL",
   "cantonName": "Glarus",
@@ -1002,6 +1174,8 @@
  {
   "id": 4244,
   "name": "Zopfi Mathias",
+  "firstName": "Mathias",
+  "lastName": "Zopfi",
   "council": "SR",
   "canton": "GL",
   "cantonName": "Glarus",
@@ -1013,6 +1187,8 @@
  {
   "id": 4070,
   "name": "Candinas Martin",
+  "firstName": "Martin",
+  "lastName": "Candinas",
   "council": "NR",
   "canton": "GR",
   "cantonName": "Graubünden",
@@ -1024,6 +1200,8 @@
  {
   "id": 10844,
   "name": "Hug Roman",
+  "firstName": "Roman",
+  "lastName": "Hug",
   "council": "NR",
   "canton": "GR",
   "cantonName": "Graubünden",
@@ -1035,6 +1213,8 @@
  {
   "id": 4167,
   "name": "Martullo-Blocher Magdalena",
+  "firstName": "Magdalena",
+  "lastName": "Martullo-Blocher",
   "council": "NR",
   "canton": "GR",
   "cantonName": "Graubünden",
@@ -1046,6 +1226,8 @@
  {
   "id": 4281,
   "name": "Pult Jon",
+  "firstName": "Jon",
+  "lastName": "Pult",
   "council": "NR",
   "canton": "GR",
   "cantonName": "Graubünden",
@@ -1059,6 +1241,8 @@
  {
   "id": 18118,
   "name": "Rathgeb Christian",
+  "firstName": "Christian",
+  "lastName": "Rathgeb",
   "council": "NR",
   "canton": "GR",
   "cantonName": "Graubünden",
@@ -1070,6 +1254,8 @@
  {
   "id": 4055,
   "name": "Engler Stefan",
+  "firstName": "Stefan",
+  "lastName": "Engler",
   "council": "SR",
   "canton": "GR",
   "cantonName": "Graubünden",
@@ -1081,6 +1267,8 @@
  {
   "id": 4078,
   "name": "Schmid Martin",
+  "firstName": "Martin",
+  "lastName": "Schmid",
   "council": "SR",
   "canton": "GR",
   "cantonName": "Graubünden",
@@ -1092,6 +1280,8 @@
  {
   "id": 16905,
   "name": "Dobler Loïc",
+  "firstName": "Loïc",
+  "lastName": "Dobler",
   "council": "NR",
   "canton": "JU",
   "cantonName": "Jura",
@@ -1103,6 +1293,8 @@
  {
   "id": 10847,
   "name": "Stettler Thomas",
+  "firstName": "Thomas",
+  "lastName": "Stettler",
   "council": "NR",
   "canton": "JU",
   "cantonName": "Jura",
@@ -1114,6 +1306,8 @@
  {
   "id": 4332,
   "name": "Crevoisier Crelier Mathilde",
+  "firstName": "Mathilde",
+  "lastName": "Crevoisier Crelier",
   "council": "SR",
   "canton": "JU",
   "cantonName": "Jura",
@@ -1125,6 +1319,8 @@
  {
   "id": 4240,
   "name": "Juillard Charles",
+  "firstName": "Charles",
+  "lastName": "Juillard",
   "council": "SR",
   "canton": "JU",
   "cantonName": "Jura",
@@ -1136,6 +1332,8 @@
  {
   "id": 10828,
   "name": "Candan Hasan",
+  "firstName": "Hasan",
+  "lastName": "Candan",
   "council": "NR",
   "canton": "LU",
   "cantonName": "Luzern",
@@ -1149,6 +1347,8 @@
  {
   "id": 4162,
   "name": "Grüter Franz",
+  "firstName": "Franz",
+  "lastName": "Grüter",
   "council": "NR",
   "canton": "LU",
   "cantonName": "Luzern",
@@ -1160,6 +1360,8 @@
  {
   "id": 10814,
   "name": "Kaufmann Pius",
+  "firstName": "Pius",
+  "lastName": "Kaufmann",
   "council": "NR",
   "canton": "LU",
   "cantonName": "Luzern",
@@ -1171,6 +1373,8 @@
  {
   "id": 4097,
   "name": "Müller Leo",
+  "firstName": "Leo",
+  "lastName": "Müller",
   "council": "NR",
   "canton": "LU",
   "cantonName": "Luzern",
@@ -1182,6 +1386,8 @@
  {
   "id": 10821,
   "name": "Roth David",
+  "firstName": "David",
+  "lastName": "Roth",
   "council": "NR",
   "canton": "LU",
   "cantonName": "Luzern",
@@ -1193,6 +1399,8 @@
  {
   "id": 4124,
   "name": "Schilliger Peter",
+  "firstName": "Peter",
+  "lastName": "Schilliger",
   "council": "NR",
   "canton": "LU",
   "cantonName": "Luzern",
@@ -1204,6 +1412,8 @@
  {
   "id": 10849,
   "name": "Thalmann-Bieri Vroni",
+  "firstName": "Vroni",
+  "lastName": "Thalmann-Bieri",
   "council": "NR",
   "canton": "LU",
   "cantonName": "Luzern",
@@ -1215,6 +1425,8 @@
  {
   "id": 4221,
   "name": "Töngi Michael",
+  "firstName": "Michael",
+  "lastName": "Töngi",
   "council": "NR",
   "canton": "LU",
   "cantonName": "Luzern",
@@ -1228,6 +1440,8 @@
  {
   "id": 4305,
   "name": "Wismer-Felder Priska",
+  "firstName": "Priska",
+  "lastName": "Wismer-Felder",
   "council": "NR",
   "canton": "LU",
   "cantonName": "Luzern",
@@ -1241,6 +1455,8 @@
  {
   "id": 4181,
   "name": "Gmür-Schönenberger Andrea",
+  "firstName": "Andrea",
+  "lastName": "Gmür-Schönenberger",
   "council": "SR",
   "canton": "LU",
   "cantonName": "Luzern",
@@ -1252,6 +1468,8 @@
  {
   "id": 4207,
   "name": "Müller Damian",
+  "firstName": "Damian",
+  "lastName": "Müller",
   "council": "SR",
   "canton": "LU",
   "cantonName": "Luzern",
@@ -1263,6 +1481,8 @@
  {
   "id": 10850,
   "name": "Calame Didier",
+  "firstName": "Didier",
+  "lastName": "Calame",
   "council": "NR",
   "canton": "NE",
   "cantonName": "Neuenburg",
@@ -1276,6 +1496,8 @@
  {
   "id": 15304,
   "name": "Chollet Clarence",
+  "firstName": "Clarence",
+  "lastName": "Chollet",
   "council": "NR",
   "canton": "NE",
   "cantonName": "Neuenburg",
@@ -1289,6 +1511,8 @@
  {
   "id": 4254,
   "name": "Cottier Damien",
+  "firstName": "Damien",
+  "lastName": "Cottier",
   "council": "NR",
   "canton": "NE",
   "cantonName": "Neuenburg",
@@ -1302,6 +1526,8 @@
  {
   "id": 10829,
   "name": "Docourt Martine",
+  "firstName": "Martine",
+  "lastName": "Docourt",
   "council": "NR",
   "canton": "NE",
   "cantonName": "Neuenburg",
@@ -1313,6 +1539,8 @@
  {
   "id": 4260,
   "name": "Fivaz Fabien",
+  "firstName": "Fabien",
+  "lastName": "Fivaz",
   "council": "SR",
   "canton": "NE",
   "cantonName": "Neuenburg",
@@ -1324,6 +1552,8 @@
  {
   "id": 4270,
   "name": "Hurni Baptiste",
+  "firstName": "Baptiste",
+  "lastName": "Hurni",
   "council": "SR",
   "canton": "NE",
   "cantonName": "Neuenburg",
@@ -1335,6 +1565,8 @@
  {
   "id": 10815,
   "name": "Durrer-Knobel Regina",
+  "firstName": "Regina",
+  "lastName": "Durrer-Knobel",
   "council": "NR",
   "canton": "NW",
   "cantonName": "Nidwalden",
@@ -1346,6 +1578,8 @@
  {
   "id": 4152,
   "name": "Wicki Hans",
+  "firstName": "Hans",
+  "lastName": "Wicki",
   "council": "SR",
   "canton": "NW",
   "cantonName": "Nidwalden",
@@ -1357,6 +1591,8 @@
  {
   "id": 4285,
   "name": "Rüegger Monika",
+  "firstName": "Monika",
+  "lastName": "Rüegger",
   "council": "NR",
   "canton": "OW",
   "cantonName": "Obwalden",
@@ -1368,6 +1604,8 @@
  {
   "id": 4206,
   "name": "Ettlin Erich",
+  "firstName": "Erich",
+  "lastName": "Ettlin",
   "council": "SR",
   "canton": "OW",
   "cantonName": "Obwalden",
@@ -1379,6 +1617,8 @@
  {
   "id": 16902,
   "name": "Bullakaj Arbër",
+  "firstName": "Arbër",
+  "lastName": "Bullakaj",
   "council": "NR",
   "canton": "SG",
   "cantonName": "St. Gallen",
@@ -1390,6 +1630,8 @@
  {
   "id": 4025,
   "name": "Büchel Roland Rino",
+  "firstName": "Roland Rino",
+  "lastName": "Büchel",
   "council": "NR",
   "canton": "SG",
   "cantonName": "St. Gallen",
@@ -1401,6 +1643,8 @@
  {
   "id": 4190,
   "name": "Dobler Marcel",
+  "firstName": "Marcel",
+  "lastName": "Dobler",
   "council": "NR",
   "canton": "SG",
   "cantonName": "St. Gallen",
@@ -1412,6 +1656,8 @@
  {
   "id": 4229,
   "name": "Egger Mike",
+  "firstName": "Mike",
+  "lastName": "Egger",
   "council": "NR",
   "canton": "SG",
   "cantonName": "St. Gallen",
@@ -1423,6 +1669,8 @@
  {
   "id": 10848,
   "name": "Gartmann Walter",
+  "firstName": "Walter",
+  "lastName": "Gartmann",
   "council": "NR",
   "canton": "SG",
   "cantonName": "St. Gallen",
@@ -1434,6 +1682,8 @@
  {
   "id": 4121,
   "name": "Gysi Barbara",
+  "firstName": "Barbara",
+  "lastName": "Gysi",
   "council": "NR",
   "canton": "SG",
   "cantonName": "St. Gallen",
@@ -1445,6 +1695,8 @@
  {
   "id": 4335,
   "name": "Götte Michael",
+  "firstName": "Michael",
+  "lastName": "Götte",
   "council": "NR",
   "canton": "SG",
   "cantonName": "St. Gallen",
@@ -1456,6 +1708,8 @@
  {
   "id": 4222,
   "name": "Paganini Nicolò",
+  "firstName": "Nicolò",
+  "lastName": "Paganini",
   "council": "NR",
   "canton": "SG",
   "cantonName": "St. Gallen",
@@ -1467,6 +1721,8 @@
  {
   "id": 3901,
   "name": "Reimann Lukas",
+  "firstName": "Lukas",
+  "lastName": "Reimann",
   "council": "NR",
   "canton": "SG",
   "cantonName": "St. Gallen",
@@ -1478,6 +1734,8 @@
  {
   "id": 4052,
   "name": "Ritter Markus",
+  "firstName": "Markus",
+  "lastName": "Ritter",
   "council": "NR",
   "canton": "SG",
   "cantonName": "St. Gallen",
@@ -1491,6 +1749,8 @@
  {
   "id": 4286,
   "name": "Ryser Franziska",
+  "firstName": "Franziska",
+  "lastName": "Ryser",
   "council": "NR",
   "canton": "SG",
   "cantonName": "St. Gallen",
@@ -1504,6 +1764,8 @@
  {
   "id": 4296,
   "name": "Vincenz-Stauffacher Susanne",
+  "firstName": "Susanne",
+  "lastName": "Vincenz-Stauffacher",
   "council": "NR",
   "canton": "SG",
   "cantonName": "St. Gallen",
@@ -1515,6 +1777,8 @@
  {
   "id": 4261,
   "name": "Friedli Esther",
+  "firstName": "Esther",
+  "lastName": "Friedli",
   "council": "SR",
   "canton": "SG",
   "cantonName": "St. Gallen",
@@ -1526,6 +1790,8 @@
  {
   "id": 4237,
   "name": "Würth Benedikt",
+  "firstName": "Benedikt",
+  "lastName": "Würth",
   "council": "SR",
   "canton": "SG",
   "cantonName": "St. Gallen",
@@ -1537,6 +1803,8 @@
  {
   "id": 14105,
   "name": "De Ventura Linda",
+  "firstName": "Linda",
+  "lastName": "De Ventura",
   "council": "NR",
   "canton": "SH",
   "cantonName": "Schaffhausen",
@@ -1550,6 +1818,8 @@
  {
   "id": 3890,
   "name": "Hurter Thomas",
+  "firstName": "Thomas",
+  "lastName": "Hurter",
   "council": "NR",
   "canton": "SH",
   "cantonName": "Schaffhausen",
@@ -1561,6 +1831,8 @@
  {
   "id": 15601,
   "name": "Brüngger Severin",
+  "firstName": "Severin",
+  "lastName": "Brüngger",
   "council": "SR",
   "canton": "SH",
   "cantonName": "Schaffhausen",
@@ -1572,6 +1844,8 @@
  {
   "id": 825,
   "name": "Germann Hannes",
+  "firstName": "Hannes",
+  "lastName": "Germann",
   "council": "SR",
   "canton": "SH",
   "cantonName": "Schaffhausen",
@@ -1583,6 +1857,8 @@
  {
   "id": 16804,
   "name": "Gantenbein Laura",
+  "firstName": "Laura",
+  "lastName": "Gantenbein",
   "council": "NR",
   "canton": "SO",
   "cantonName": "Solothurn",
@@ -1596,6 +1872,8 @@
  {
   "id": 4164,
   "name": "Imark Christian",
+  "firstName": "Christian",
+  "lastName": "Imark",
   "council": "NR",
   "canton": "SO",
   "cantonName": "Solothurn",
@@ -1607,6 +1885,8 @@
  {
   "id": 10810,
   "name": "Michel Simon",
+  "firstName": "Simon",
+  "lastName": "Michel",
   "council": "NR",
   "canton": "SO",
   "cantonName": "Solothurn",
@@ -1620,6 +1900,8 @@
  {
   "id": 4063,
   "name": "Müller-Altermatt Stefan",
+  "firstName": "Stefan",
+  "lastName": "Müller-Altermatt",
   "council": "NR",
   "canton": "SO",
   "cantonName": "Solothurn",
@@ -1631,6 +1913,8 @@
  {
   "id": 11506,
   "name": "Rumy Farah",
+  "firstName": "Farah",
+  "lastName": "Rumy",
   "council": "NR",
   "canton": "SO",
   "cantonName": "Solothurn",
@@ -1642,6 +1926,8 @@
  {
   "id": 10846,
   "name": "Wyssmann Rémy",
+  "firstName": "Rémy",
+  "lastName": "Wyssmann",
   "council": "NR",
   "canton": "SO",
   "cantonName": "Solothurn",
@@ -1653,6 +1939,8 @@
  {
   "id": 3871,
   "name": "Bischof Pirmin",
+  "firstName": "Pirmin",
+  "lastName": "Bischof",
   "council": "SR",
   "canton": "SO",
   "cantonName": "Solothurn",
@@ -1664,6 +1952,8 @@
  {
   "id": 4283,
   "name": "Roth Franziska",
+  "firstName": "Franziska",
+  "lastName": "Roth",
   "council": "SR",
   "canton": "SO",
   "cantonName": "Solothurn",
@@ -1675,6 +1965,8 @@
  {
   "id": 10816,
   "name": "Blunschy Dominik",
+  "firstName": "Dominik",
+  "lastName": "Blunschy",
   "council": "NR",
   "canton": "SZ",
   "cantonName": "Schwyz",
@@ -1688,6 +1980,8 @@
  {
   "id": 10845,
   "name": "Bürgi Roman",
+  "firstName": "Roman",
+  "lastName": "Bürgi",
   "council": "NR",
   "canton": "SZ",
   "cantonName": "Schwyz",
@@ -1699,6 +1993,8 @@
  {
   "id": 4160,
   "name": "Dettling Marcel",
+  "firstName": "Marcel",
+  "lastName": "Dettling",
   "council": "NR",
   "canton": "SZ",
   "cantonName": "Schwyz",
@@ -1710,6 +2006,8 @@
  {
   "id": 10808,
   "name": "Theiler Heinz",
+  "firstName": "Heinz",
+  "lastName": "Theiler",
   "council": "NR",
   "canton": "SZ",
   "cantonName": "Schwyz",
@@ -1721,6 +2019,8 @@
  {
   "id": 4116,
   "name": "Gössi Petra",
+  "firstName": "Petra",
+  "lastName": "Gössi",
   "council": "SR",
   "canton": "SZ",
   "cantonName": "Schwyz",
@@ -1732,6 +2032,8 @@
  {
   "id": 1159,
   "name": "Schwander Pirmin",
+  "firstName": "Pirmin",
+  "lastName": "Schwander",
   "council": "SR",
   "canton": "SZ",
   "cantonName": "Schwyz",
@@ -1743,6 +2045,8 @@
  {
   "id": 4216,
   "name": "Gutjahr Diana",
+  "firstName": "Diana",
+  "lastName": "Gutjahr",
   "council": "NR",
   "canton": "TG",
   "cantonName": "Thurgau",
@@ -1754,6 +2058,8 @@
  {
   "id": 4118,
   "name": "Lohr Christian",
+  "firstName": "Christian",
+  "lastName": "Lohr",
   "council": "NR",
   "canton": "TG",
   "cantonName": "Thurgau",
@@ -1765,6 +2071,8 @@
  {
   "id": 10826,
   "name": "Schläfli Nina",
+  "firstName": "Nina",
+  "lastName": "Schläfli",
   "council": "NR",
   "canton": "TG",
   "cantonName": "Thurgau",
@@ -1776,6 +2084,8 @@
  {
   "id": 10843,
   "name": "Schmid Pascal",
+  "firstName": "Pascal",
+  "lastName": "Schmid",
   "council": "NR",
   "canton": "TG",
   "cantonName": "Thurgau",
@@ -1787,6 +2097,8 @@
  {
   "id": 4293,
   "name": "Strupler Manuel",
+  "firstName": "Manuel",
+  "lastName": "Strupler",
   "council": "NR",
   "canton": "TG",
   "cantonName": "Thurgau",
@@ -1798,6 +2110,8 @@
  {
   "id": 10806,
   "name": "Vietze Kris",
+  "firstName": "Kris",
+  "lastName": "Vietze",
   "council": "NR",
   "canton": "TG",
   "cantonName": "Thurgau",
@@ -1809,6 +2123,8 @@
  {
   "id": 1106,
   "name": "Häberli-Koller Brigitte",
+  "firstName": "Brigitte",
+  "lastName": "Häberli-Koller",
   "council": "SR",
   "canton": "TG",
   "cantonName": "Thurgau",
@@ -1820,6 +2136,8 @@
  {
   "id": 4241,
   "name": "Stark Jakob",
+  "firstName": "Jakob",
+  "lastName": "Stark",
   "council": "SR",
   "canton": "TG",
   "cantonName": "Thurgau",
@@ -1831,6 +2149,8 @@
  {
   "id": 4259,
   "name": "Farinelli Alex",
+  "firstName": "Alex",
+  "lastName": "Farinelli",
   "council": "NR",
   "canton": "TI",
   "cantonName": "Tessin",
@@ -1844,6 +2164,8 @@
  {
   "id": 11505,
   "name": "Fonio Giorgio",
+  "firstName": "Giorgio",
+  "lastName": "Fonio",
   "council": "NR",
   "canton": "TI",
   "cantonName": "Tessin",
@@ -1857,6 +2179,8 @@
  {
   "id": 10807,
   "name": "Gianini Simone",
+  "firstName": "Simone",
+  "lastName": "Gianini",
   "council": "NR",
   "canton": "TI",
   "cantonName": "Tessin",
@@ -1870,6 +2194,8 @@
  {
   "id": 4268,
   "name": "Gysin Greta",
+  "firstName": "Greta",
+  "lastName": "Gysin",
   "council": "NR",
   "canton": "TI",
   "cantonName": "Tessin",
@@ -1883,6 +2209,8 @@
  {
   "id": 10842,
   "name": "Pamini Paolo",
+  "firstName": "Paolo",
+  "lastName": "Pamini",
   "council": "NR",
   "canton": "TI",
   "cantonName": "Tessin",
@@ -1894,6 +2222,8 @@
  {
   "id": 4046,
   "name": "Quadri Lorenzo",
+  "firstName": "Lorenzo",
+  "lastName": "Quadri",
   "council": "NR",
   "canton": "TI",
   "cantonName": "Tessin",
@@ -1905,6 +2235,8 @@
  {
   "id": 18110,
   "name": "Soldati Roberta",
+  "firstName": "Roberta",
+  "lastName": "Soldati",
   "council": "NR",
   "canton": "TI",
   "cantonName": "Tessin",
@@ -1916,6 +2248,8 @@
  {
   "id": 4312,
   "name": "Storni Bruno",
+  "firstName": "Bruno",
+  "lastName": "Storni",
   "council": "NR",
   "canton": "TI",
   "cantonName": "Tessin",
@@ -1927,6 +2261,8 @@
  {
   "id": 4159,
   "name": "Chiesa Marco",
+  "firstName": "Marco",
+  "lastName": "Chiesa",
   "council": "SR",
   "canton": "TI",
   "cantonName": "Tessin",
@@ -1938,6 +2274,8 @@
  {
   "id": 4072,
   "name": "Regazzi Fabio",
+  "firstName": "Fabio",
+  "lastName": "Regazzi",
   "council": "SR",
   "canton": "TI",
   "cantonName": "Tessin",
@@ -1949,6 +2287,8 @@
  {
   "id": 4292,
   "name": "Stadler Simon",
+  "firstName": "Simon",
+  "lastName": "Stadler",
   "council": "NR",
   "canton": "UR",
   "cantonName": "Uri",
@@ -1960,6 +2300,8 @@
  {
   "id": 4151,
   "name": "Dittli Josef",
+  "firstName": "Josef",
+  "lastName": "Dittli",
   "council": "SR",
   "canton": "UR",
   "cantonName": "Uri",
@@ -1971,6 +2313,8 @@
  {
   "id": 4243,
   "name": "Z'graggen Heidi",
+  "firstName": "Heidi",
+  "lastName": "Z'graggen",
   "council": "SR",
   "canton": "UR",
   "cantonName": "Uri",
@@ -1982,6 +2326,8 @@
  {
   "id": 4213,
   "name": "Bendahan Samuel",
+  "firstName": "Samuel",
+  "lastName": "Bendahan",
   "council": "NR",
   "canton": "VD",
   "cantonName": "Waadt",
@@ -1993,6 +2339,8 @@
  {
   "id": 4156,
   "name": "Buffat Michaël",
+  "firstName": "Michaël",
+  "lastName": "Buffat",
   "council": "NR",
   "canton": "VD",
   "cantonName": "Waadt",
@@ -2004,6 +2352,8 @@
  {
   "id": 10817,
   "name": "Chappuis Isabelle",
+  "firstName": "Isabelle",
+  "lastName": "Chappuis",
   "council": "NR",
   "canton": "VD",
   "cantonName": "Waadt",
@@ -2017,6 +2367,8 @@
  {
   "id": 4219,
   "name": "Crottaz Brigitte",
+  "firstName": "Brigitte",
+  "lastName": "Crottaz",
   "council": "NR",
   "canton": "VD",
   "cantonName": "Waadt",
@@ -2030,6 +2382,8 @@
  {
   "id": 4077,
   "name": "Feller Olivier",
+  "firstName": "Olivier",
+  "lastName": "Feller",
   "council": "NR",
   "canton": "VD",
   "cantonName": "Waadt",
@@ -2043,6 +2397,8 @@
  {
   "id": 10835,
   "name": "Freymond Sylvain",
+  "firstName": "Sylvain",
+  "lastName": "Freymond",
   "council": "NR",
   "canton": "VD",
   "cantonName": "Waadt",
@@ -2056,6 +2412,8 @@
  {
   "id": 15004,
   "name": "Gaillard Benoît",
+  "firstName": "Benoît",
+  "lastName": "Gaillard",
   "council": "NR",
   "canton": "VD",
   "cantonName": "Waadt",
@@ -2067,6 +2425,8 @@
  {
   "id": 10820,
   "name": "Jaccoud Jessica",
+  "firstName": "Jessica",
+  "lastName": "Jaccoud",
   "council": "NR",
   "canton": "VD",
   "cantonName": "Waadt",
@@ -2078,6 +2438,8 @@
  {
   "id": 4327,
   "name": "Mahaim Raphaël",
+  "firstName": "Raphaël",
+  "lastName": "Mahaim",
   "council": "NR",
   "canton": "VD",
   "cantonName": "Waadt",
@@ -2091,6 +2453,8 @@
  {
   "id": 4278,
   "name": "Michaud Gigon Sophie",
+  "firstName": "Sophie",
+  "lastName": "Michaud Gigon",
   "council": "NR",
   "canton": "VD",
   "cantonName": "Waadt",
@@ -2104,6 +2468,8 @@
  {
   "id": 4168,
   "name": "Nicolet Jacques",
+  "firstName": "Jacques",
+  "lastName": "Nicolet",
   "council": "NR",
   "canton": "VD",
   "cantonName": "Waadt",
@@ -2115,6 +2481,8 @@
  {
   "id": 10840,
   "name": "Pahud Yvan",
+  "firstName": "Yvan",
+  "lastName": "Pahud",
   "council": "NR",
   "canton": "VD",
   "cantonName": "Waadt",
@@ -2128,6 +2496,8 @@
  {
   "id": 4280,
   "name": "Porchet Léonore",
+  "firstName": "Léonore",
+  "lastName": "Porchet",
   "council": "NR",
   "canton": "VD",
   "cantonName": "Waadt",
@@ -2141,6 +2511,8 @@
  {
   "id": 4329,
   "name": "Ruch Daniel",
+  "firstName": "Daniel",
+  "lastName": "Ruch",
   "council": "NR",
   "canton": "VD",
   "cantonName": "Waadt",
@@ -2154,6 +2526,8 @@
  {
   "id": 10827,
   "name": "Tschopp Jean",
+  "firstName": "Jean",
+  "lastName": "Tschopp",
   "council": "NR",
   "canton": "VD",
   "cantonName": "Waadt",
@@ -2167,6 +2541,8 @@
  {
   "id": 10825,
   "name": "Tuosto Brenda",
+  "firstName": "Brenda",
+  "lastName": "Tuosto",
   "council": "NR",
   "canton": "VD",
   "cantonName": "Waadt",
@@ -2178,6 +2554,8 @@
  {
   "id": 4323,
   "name": "Weber Céline",
+  "firstName": "Céline",
+  "lastName": "Weber",
   "council": "NR",
   "canton": "VD",
   "cantonName": "Waadt",
@@ -2189,6 +2567,8 @@
  {
   "id": 4194,
   "name": "Wehrli Laurent",
+  "firstName": "Laurent",
+  "lastName": "Wehrli",
   "council": "NR",
   "canton": "VD",
   "cantonName": "Waadt",
@@ -2202,6 +2582,8 @@
  {
   "id": 4257,
   "name": "de Quattro Jacqueline",
+  "firstName": "Jacqueline",
+  "lastName": "de Quattro",
   "council": "NR",
   "canton": "VD",
   "cantonName": "Waadt",
@@ -2213,6 +2595,8 @@
  {
   "id": 10805,
   "name": "Broulis Pascal",
+  "firstName": "Pascal",
+  "lastName": "Broulis",
   "council": "SR",
   "canton": "VD",
   "cantonName": "Waadt",
@@ -2224,6 +2608,8 @@
  {
   "id": 491,
   "name": "Maillard Pierre-Yves",
+  "firstName": "Pierre-Yves",
+  "lastName": "Maillard",
   "council": "SR",
   "canton": "VD",
   "cantonName": "Waadt",
@@ -2235,6 +2621,8 @@
  {
   "id": 4154,
   "name": "Addor Jean-Luc",
+  "firstName": "Jean-Luc",
+  "lastName": "Addor",
   "council": "NR",
   "canton": "VS",
   "cantonName": "Wallis",
@@ -2248,6 +2636,8 @@
  {
   "id": 4320,
   "name": "Amoos Emmanuel",
+  "firstName": "Emmanuel",
+  "lastName": "Amoos",
   "council": "NR",
   "canton": "VS",
   "cantonName": "Wallis",
@@ -2261,6 +2651,8 @@
  {
   "id": 4230,
   "name": "Bregy Philipp Matthias",
+  "firstName": "Philipp Matthias",
+  "lastName": "Bregy",
   "council": "NR",
   "canton": "VS",
   "cantonName": "Wallis",
@@ -2272,6 +2664,8 @@
  {
   "id": 4253,
   "name": "Clivaz Christophe",
+  "firstName": "Christophe",
+  "lastName": "Clivaz",
   "council": "NR",
   "canton": "VS",
   "cantonName": "Wallis",
@@ -2285,6 +2679,8 @@
  {
   "id": 4319,
   "name": "Graber Michael",
+  "firstName": "Michael",
+  "lastName": "Graber",
   "council": "NR",
   "canton": "VS",
   "cantonName": "Wallis",
@@ -2296,6 +2692,8 @@
  {
   "id": 4271,
   "name": "Kamerzin Sidney",
+  "firstName": "Sidney",
+  "lastName": "Kamerzin",
   "council": "NR",
   "canton": "VS",
   "cantonName": "Wallis",
@@ -2309,6 +2707,8 @@
  {
   "id": 4193,
   "name": "Nantermod Philippe",
+  "firstName": "Philippe",
+  "lastName": "Nantermod",
   "council": "NR",
   "canton": "VS",
   "cantonName": "Wallis",
@@ -2320,6 +2720,8 @@
  {
   "id": 4220,
   "name": "Roduit Benjamin",
+  "firstName": "Benjamin",
+  "lastName": "Roduit",
   "council": "NR",
   "canton": "VS",
   "cantonName": "Wallis",
@@ -2331,6 +2733,8 @@
  {
   "id": 4303,
   "name": "Maret Marianne",
+  "firstName": "Marianne",
+  "lastName": "Maret",
   "council": "SR",
   "canton": "VS",
   "cantonName": "Wallis",
@@ -2342,6 +2746,8 @@
  {
   "id": 4204,
   "name": "Rieder Beat",
+  "firstName": "Beat",
+  "lastName": "Rieder",
   "council": "SR",
   "canton": "VS",
   "cantonName": "Wallis",
@@ -2353,6 +2759,8 @@
  {
   "id": 4053,
   "name": "Aeschi Thomas",
+  "firstName": "Thomas",
+  "lastName": "Aeschi",
   "council": "NR",
   "canton": "ZG",
   "cantonName": "Zug",
@@ -2364,6 +2772,8 @@
  {
   "id": 1109,
   "name": "Pfister Gerhard",
+  "firstName": "Gerhard",
+  "lastName": "Pfister",
   "council": "NR",
   "canton": "ZG",
   "cantonName": "Zug",
@@ -2377,6 +2787,8 @@
  {
   "id": 4298,
   "name": "Weichelt Manuela",
+  "firstName": "Manuela",
+  "lastName": "Weichelt",
   "council": "NR",
   "canton": "ZG",
   "cantonName": "Zug",
@@ -2390,6 +2802,8 @@
  {
   "id": 4153,
   "name": "Hegglin Peter",
+  "firstName": "Peter",
+  "lastName": "Hegglin",
   "council": "SR",
   "canton": "ZG",
   "cantonName": "Zug",
@@ -2401,6 +2815,8 @@
  {
   "id": 4309,
   "name": "Michel Matthias",
+  "firstName": "Matthias",
+  "lastName": "Michel",
   "council": "SR",
   "canton": "ZG",
   "cantonName": "Zug",
@@ -2412,6 +2828,8 @@
  {
   "id": 10812,
   "name": "Alijaj Islam",
+  "firstName": "Islam",
+  "lastName": "Alijaj",
   "council": "NR",
   "canton": "ZH",
   "cantonName": "Zürich",
@@ -2423,6 +2841,8 @@
  {
   "id": 4058,
   "name": "Badran Jacqueline",
+  "firstName": "Jacqueline",
+  "lastName": "Badran",
   "council": "NR",
   "canton": "ZH",
   "cantonName": "Zürich",
@@ -2434,6 +2854,8 @@
  {
   "id": 10804,
   "name": "Balmer Bettina",
+  "firstName": "Bettina",
+  "lastName": "Balmer",
   "council": "NR",
   "canton": "ZH",
   "cantonName": "Zürich",
@@ -2447,6 +2869,8 @@
  {
   "id": 10818,
   "name": "Barandun Nicole",
+  "firstName": "Nicole",
+  "lastName": "Barandun",
   "council": "NR",
   "canton": "ZH",
   "cantonName": "Zürich",
@@ -2458,6 +2882,8 @@
  {
   "id": 1138,
   "name": "Bäumle Martin",
+  "firstName": "Martin",
+  "lastName": "Bäumle",
   "council": "NR",
   "canton": "ZH",
   "cantonName": "Zürich",
@@ -2469,6 +2895,8 @@
  {
   "id": 10819,
   "name": "Bürgin Yvonne",
+  "firstName": "Yvonne",
+  "lastName": "Bürgin",
   "council": "NR",
   "canton": "ZH",
   "cantonName": "Zürich",
@@ -2482,6 +2910,8 @@
  {
   "id": 17301,
   "name": "Dünki-Bättig Michèle",
+  "firstName": "Michèle",
+  "lastName": "Dünki-Bättig",
   "council": "NR",
   "canton": "ZH",
   "cantonName": "Zürich",
@@ -2495,6 +2925,8 @@
  {
   "id": 10833,
   "name": "Fehr Düsel Nina",
+  "firstName": "Nina",
+  "lastName": "Fehr Düsel",
   "council": "NR",
   "canton": "ZH",
   "cantonName": "Zürich",
@@ -2506,6 +2938,8 @@
  {
   "id": 4326,
   "name": "Fischer Benjamin",
+  "firstName": "Benjamin",
+  "lastName": "Fischer",
   "council": "NR",
   "canton": "ZH",
   "cantonName": "Zürich",
@@ -2517,6 +2951,8 @@
  {
   "id": 4267,
   "name": "Gredig Corina",
+  "firstName": "Corina",
+  "lastName": "Gredig",
   "council": "NR",
   "canton": "ZH",
   "cantonName": "Zürich",
@@ -2528,6 +2964,8 @@
  {
   "id": 4214,
   "name": "Gugger Niklaus-Samuel",
+  "firstName": "Niklaus-Samuel",
+  "lastName": "Gugger",
   "council": "NR",
   "canton": "ZH",
   "cantonName": "Zürich",
@@ -2541,6 +2979,8 @@
  {
   "id": 4236,
   "name": "Haab Martin",
+  "firstName": "Martin",
+  "lastName": "Haab",
   "council": "NR",
   "canton": "ZH",
   "cantonName": "Zürich",
@@ -2552,6 +2992,8 @@
  {
   "id": 11507,
   "name": "Hässig Patrick",
+  "firstName": "Patrick",
+  "lastName": "Hässig",
   "council": "NR",
   "canton": "ZH",
   "cantonName": "Zürich",
@@ -2563,6 +3005,8 @@
  {
   "id": 10831,
   "name": "Hübscher Martin",
+  "firstName": "Martin",
+  "lastName": "Hübscher",
   "council": "NR",
   "canton": "ZH",
   "cantonName": "Zürich",
@@ -2574,6 +3018,8 @@
  {
   "id": 4225,
   "name": "Kutter Philipp",
+  "firstName": "Philipp",
+  "lastName": "Kutter",
   "council": "NR",
   "canton": "ZH",
   "cantonName": "Zürich",
@@ -2585,6 +3031,8 @@
  {
   "id": 4197,
   "name": "Marti Min Li",
+  "firstName": "Min Li",
+  "lastName": "Marti",
   "council": "NR",
   "canton": "ZH",
   "cantonName": "Zürich",
@@ -2598,6 +3046,8 @@
  {
   "id": 4144,
   "name": "Matter Thomas",
+  "firstName": "Thomas",
+  "lastName": "Matter",
   "council": "NR",
   "canton": "ZH",
   "cantonName": "Zürich",
@@ -2609,6 +3059,8 @@
  {
   "id": 4198,
   "name": "Meyer Mattea",
+  "firstName": "Mattea",
+  "lastName": "Meyer",
   "council": "NR",
   "canton": "ZH",
   "cantonName": "Zürich",
@@ -2620,6 +3072,8 @@
  {
   "id": 4223,
   "name": "Molina Fabian",
+  "firstName": "Fabian",
+  "lastName": "Molina",
   "council": "NR",
   "canton": "ZH",
   "cantonName": "Zürich",
@@ -2633,6 +3087,8 @@
  {
   "id": 4141,
   "name": "Portmann Hans-Peter",
+  "firstName": "Hans-Peter",
+  "lastName": "Portmann",
   "council": "NR",
   "canton": "ZH",
   "cantonName": "Zürich",
@@ -2644,6 +3100,8 @@
  {
   "id": 3999,
   "name": "Prelicz-Huber Katharina",
+  "firstName": "Katharina",
+  "lastName": "Prelicz-Huber",
   "council": "NR",
   "canton": "ZH",
   "cantonName": "Zürich",
@@ -2657,6 +3115,8 @@
  {
   "id": 10824,
   "name": "Rosenwasser Anna",
+  "firstName": "Anna",
+  "lastName": "Rosenwasser",
   "council": "NR",
   "canton": "ZH",
   "cantonName": "Zürich",
@@ -2670,6 +3130,8 @@
  {
   "id": 4125,
   "name": "Rutz Gregor",
+  "firstName": "Gregor",
+  "lastName": "Rutz",
   "council": "NR",
   "canton": "ZH",
   "cantonName": "Zürich",
@@ -2681,6 +3143,8 @@
  {
   "id": 4202,
   "name": "Sauter Regine",
+  "firstName": "Regine",
+  "lastName": "Sauter",
   "council": "NR",
   "canton": "ZH",
   "cantonName": "Zürich",
@@ -2694,6 +3158,8 @@
  {
   "id": 4287,
   "name": "Schaffner Barbara",
+  "firstName": "Barbara",
+  "lastName": "Schaffner",
   "council": "NR",
   "canton": "ZH",
   "cantonName": "Zürich",
@@ -2705,6 +3171,8 @@
  {
   "id": 4288,
   "name": "Schlatter Marionna",
+  "firstName": "Marionna",
+  "lastName": "Schlatter",
   "council": "NR",
   "canton": "ZH",
   "cantonName": "Zürich",
@@ -2718,6 +3186,8 @@
  {
   "id": 4234,
   "name": "Schläpfer Therese",
+  "firstName": "Therese",
+  "lastName": "Schläpfer",
   "council": "NR",
   "canton": "ZH",
   "cantonName": "Zürich",
@@ -2729,6 +3199,8 @@
  {
   "id": 17401,
   "name": "Schmaltz Anna-Béatrice",
+  "firstName": "Anna-Béatrice",
+  "lastName": "Schmaltz",
   "council": "NR",
   "canton": "ZH",
   "cantonName": "Zürich",
@@ -2742,6 +3214,8 @@
  {
   "id": 4289,
   "name": "Schneider Meret",
+  "firstName": "Meret",
+  "lastName": "Schneider",
   "council": "NR",
   "canton": "ZH",
   "cantonName": "Zürich",
@@ -2755,6 +3229,8 @@
  {
   "id": 4199,
   "name": "Seiler Graf Priska",
+  "firstName": "Priska",
+  "lastName": "Seiler Graf",
   "council": "NR",
   "canton": "ZH",
   "cantonName": "Zürich",
@@ -2768,6 +3244,8 @@
  {
   "id": 4290,
   "name": "Silberschmidt Andri",
+  "firstName": "Andri",
+  "lastName": "Silberschmidt",
   "council": "NR",
   "canton": "ZH",
   "cantonName": "Zürich",
@@ -2779,6 +3257,8 @@
  {
   "id": 4174,
   "name": "Steinemann Barbara",
+  "firstName": "Barbara",
+  "lastName": "Steinemann",
   "council": "NR",
   "canton": "ZH",
   "cantonName": "Zürich",
@@ -2790,6 +3270,8 @@
  {
   "id": 4175,
   "name": "Tuena Mauro",
+  "firstName": "Mauro",
+  "lastName": "Tuena",
   "council": "NR",
   "canton": "ZH",
   "cantonName": "Zürich",
@@ -2801,6 +3283,8 @@
  {
   "id": 10838,
   "name": "Vontobel Erich",
+  "firstName": "Erich",
+  "lastName": "Vontobel",
   "council": "NR",
   "canton": "ZH",
   "cantonName": "Zürich",
@@ -2814,6 +3298,8 @@
  {
   "id": 4177,
   "name": "Walliser Bruno",
+  "firstName": "Bruno",
+  "lastName": "Walliser",
   "council": "NR",
   "canton": "ZH",
   "cantonName": "Zürich",
@@ -2825,6 +3311,8 @@
  {
   "id": 4142,
   "name": "Walti Beat",
+  "firstName": "Beat",
+  "lastName": "Walti",
   "council": "NR",
   "canton": "ZH",
   "cantonName": "Zürich",
@@ -2836,6 +3324,8 @@
  {
   "id": 3891,
   "name": "Jositsch Daniel",
+  "firstName": "Daniel",
+  "lastName": "Jositsch",
   "council": "SR",
   "canton": "ZH",
   "cantonName": "Zürich",
@@ -2847,6 +3337,8 @@
  {
   "id": 3897,
   "name": "Moser Tiana Angelina",
+  "firstName": "Tiana Angelina",
+  "lastName": "Moser",
   "council": "SR",
   "canton": "ZH",
   "cantonName": "Zürich",

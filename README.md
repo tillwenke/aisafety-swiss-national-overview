@@ -28,6 +28,11 @@ The motions now go to the Council of States.
 - **Hovering (or tapping) a canton** lists its National Council and Council of States
   members, each shown with a dot in their stance colour.
 
+## The member list
+
+Below the map, all 246 members are listed A–Z by surname with their stance written out,
+so the browser's own search (Ctrl+F) finds any name.
+
 ## Data
 
 - `data/members.json` — all 246 active members of the 52nd legislative period with

@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Swiss AI Safety — National Overview</title>
   <meta name="description" content="Map of Swiss parliamentarians' stances on AI safety, based on signers and proposers of motions 26.4653–26.4658.">
-  <link rel="stylesheet" href="src/style.css">
+  <link rel="stylesheet" href="src/style.css?v=2">
 </head>
 <body>
   <header>
@@ -27,7 +27,7 @@
       <div class="map-wrap">
         <svg id="map" viewBox="0 0 900 620" role="img" aria-label="Map of Switzerland coloured by AI-safety stance"></svg>
         <div id="tooltip" class="tooltip hidden"></div>
-        <p class="hint">Hover or tap a canton to see its parliamentarians.</p>
+        <p class="hint">Hover or tap a canton to see its parliamentarians, or search the <a href="#members">list of all members</a>.</p>
       </div>
 
       <aside id="panel" class="panel">
@@ -50,6 +50,12 @@
         The adoption on 18 December 2026 does not change any grade, because no individual votes were recorded.</p>
     </section>
 
+    <section class="members" id="members">
+      <h2>All members, A–Z</h2>
+      <p class="muted">Press Ctrl+F (⌘F on a Mac) and type a name to see that person's stance. Sorted by surname. NR = National Council, SR = Council of States.</p>
+      <ul id="member-list" class="member-list"></ul>
+    </section>
+
     <section class="motions">
       <h2>The motions</h2>
       <p>Six equivalent motions with identical wording were tabled in the National Council on 2 October 2026.
@@ -67,6 +73,6 @@
     </p>
   </footer>
 
-  <script src="src/app.js"></script>
+  <script src="src/app.js?v=2"></script>
 </body>
 </html>

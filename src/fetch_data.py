@@ -120,6 +120,8 @@ def main():
         members.append({
             "id": cid,
             "name": f"{d.get('lastName','')} {d.get('firstName','')}".strip(),
+            "firstName": d.get("firstName", ""),
+            "lastName": d.get("lastName", ""),
             "council": "NR" if d.get("council") == "N" else ("SR" if d.get("council") == "S" else d.get("council")),
             "canton": d.get("cantonName") or d.get("canton"),
             "cantonName": d.get("canton"),
