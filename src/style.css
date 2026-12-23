@@ -110,6 +110,7 @@ main { max-width: 1200px; margin: 0 auto; padding: 1rem 1.25rem 2rem; }
 .dot-proposer { background: var(--proposer); }
 .dot-signer { background: var(--signer); border: 1px solid #4ade80; }
 .dot-neutral { background: var(--neutral); }
+.dot-pending { background: transparent; border: 2px solid var(--neutral); }
 .member-meta { color: var(--muted); font-size: 0.78rem; }
 .stance-summary { font-size: 0.85rem; color: var(--muted); margin: 0 0 0.6rem; }
 .muted { color: var(--muted); }
@@ -138,7 +139,7 @@ main { max-width: 1200px; margin: 0 auto; padding: 1rem 1.25rem 2rem; }
 .member-list .member-meta { display: block; }
 .stance-proposer, .stance-signer { color: var(--proposer); }
 .stance-proposer { font-weight: 600; }
-.stance-neutral { color: var(--muted); }
+.stance-neutral, .stance-pending { color: var(--muted); }
 
 .motion-list { display: grid; gap: 0.6rem; grid-template-columns: repeat(auto-fill, minmax(min(320px, 100%), 1fr)); }
 .motion-card {

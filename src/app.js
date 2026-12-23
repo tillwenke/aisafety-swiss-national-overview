@@ -2,12 +2,13 @@
  * Renders a canton map coloured by the aggregate AI-safety stance of each
  * canton's parliamentarians. Hovering a canton lists its members.
  *
- * Scoring: proposer (very good) = 2, signer (good) = 1, neutral = 0.
+ * Scoring: proposer (very good) = 2, signer (good) = 1, neutral and pending = 0.
+ * pending = Council of States member, who could not sign the motions.
  */
 
-const STANCE_SCORE = { proposer: 2, signer: 1, neutral: 0 };
-const STANCE_LABEL = { proposer: "Very good (proposer)", signer: "Good (signer)", neutral: "Neutral" };
-const STANCE_CLASS = { proposer: "dot-proposer", signer: "dot-signer", neutral: "dot-neutral" };
+const STANCE_SCORE = { proposer: 2, signer: 1, neutral: 0, pending: 0 };
+const STANCE_LABEL = { proposer: "Very good (proposer)", signer: "Good (signer)", neutral: "Neutral", pending: "No position yet (Council of States)" };
+const STANCE_CLASS = { proposer: "dot-proposer", signer: "dot-signer", neutral: "dot-neutral", pending: "dot-pending" };
 
 const NEUTRAL_COLOR = [229, 231, 235];   // grey-200
 const LOW_COLOR = [187, 247, 208];       // green-200
@@ -83,7 +84,7 @@ async function main() {
   }
   for (const k of Object.keys(byCanton)) {
     byCanton[k].sort((a, b) =>
-      (STANCE_SCORE[b.stance] - STANCE_SCORE[a.stance]) || a.name.localeCompare(b.name)
+      (STANCE_SCORE[b.stance] - STANCE_SCORE[a.stance]) || ((a.stance === "pending") - (b.stance === "pending")) || a.name.localeCompare(b.name)
     );
   }
 
@@ -97,6 +98,7 @@ async function main() {
         proposer: list.filter((m) => m.stance === "proposer").length,
         signer: list.filter((m) => m.stance === "signer").length,
         neutral: list.filter((m) => m.stance === "neutral").length,
+        pending: list.filter((m) => m.stance === "pending").length,
       },
       members: list,
     };
@@ -125,7 +127,7 @@ async function main() {
       tooltip.style.top = `${e.clientY - rect.top}px`;
       const a = agg[abbr];
       tooltip.textContent = a
-        ? `${f.properties.name} (${abbr}) — ${a.counts.proposer} very good, ${a.counts.signer} good, ${a.counts.neutral} neutral`
+        ? `${f.properties.name} (${abbr}) — ${a.counts.proposer} very good, ${a.counts.signer} good, ${a.counts.neutral} neutral, ${a.counts.pending} no position yet`
         : `${f.properties.name} (${abbr})`;
       showPanel(abbr, f.properties.name);
     });
@@ -146,7 +148,7 @@ async function main() {
       return;
     }
     const summary = `<p class="stance-summary">${a.members.length} parliamentarians:
-      <b>${a.counts.proposer}</b> very good · <b>${a.counts.signer}</b> good · <b>${a.counts.neutral}</b> neutral</p>`;
+      <b>${a.counts.proposer}</b> very good · <b>${a.counts.signer}</b> good · <b>${a.counts.neutral}</b> neutral · <b>${a.counts.pending}</b> no position yet</p>`;
     const items = a.members
       .map(
         (m) => `<li>

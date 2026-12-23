@@ -9,7 +9,8 @@ modelled on the [ASVA National Overview](https://aisafetyvoteralliance.co.uk/ove
 | --- | --- | --- |
 | **Very good** | Proposed one of the motions | `author` role on a motion |
 | **Good** | Co-signed one of the motions | `cosign` role on a motion |
-| **Neutral** | No signal | everyone else |
+| **Neutral** | Could have signed, did not | other National Council members |
+| **No position yet** | Could not sign: the motions were tabled in the National Council | Council of States members |
 
 The motions are the six equivalent National Council motions **26.4653–26.4658**
 ("Internationale KI-Sicherheit mit Schweizer Führungsanspruch gestalten"), including
@@ -23,7 +24,7 @@ The motions now go to the Council of States.
 ## The map
 
 - Each **canton** is shaded by the aggregate stance of its parliamentarians
-  (very good = 2, good = 1, neutral = 0; averaged over the canton's members).
+  (very good = 2, good = 1, neutral or no position yet = 0; averaged over the canton's members).
   Grey cantons have no signalled stance.
 - **Hovering (or tapping) a canton** lists its National Council and Council of States
   members, each shown with a dot in their stance colour.

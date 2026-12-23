@@ -231,7 +231,7 @@
   "cantonName": "Aargau",
   "party": "M-E",
   "faction": "M-E",
-  "stance": "neutral",
+  "stance": "pending",
   "motions": []
  },
  {
@@ -244,7 +244,7 @@
   "cantonName": "Aargau",
   "party": "FDP-Liberale",
   "faction": "RL",
-  "stance": "neutral",
+  "stance": "pending",
   "motions": []
  },
  {
@@ -270,7 +270,7 @@
   "cantonName": "Appenzell I.-Rh.",
   "party": "M-E",
   "faction": "M-E",
-  "stance": "neutral",
+  "stance": "pending",
   "motions": []
  },
  {
@@ -296,7 +296,7 @@
   "cantonName": "Appenzell A.-Rh.",
   "party": "FDP-Liberale",
   "faction": "RL",
-  "stance": "neutral",
+  "stance": "pending",
   "motions": []
  },
  {
@@ -641,7 +641,7 @@
   "cantonName": "Bern",
   "party": "SVP",
   "faction": "V",
-  "stance": "neutral",
+  "stance": "pending",
   "motions": []
  },
  {
@@ -654,7 +654,7 @@
   "cantonName": "Bern",
   "party": "SP",
   "faction": "S",
-  "stance": "neutral",
+  "stance": "pending",
   "motions": []
  },
  {
@@ -762,7 +762,7 @@
   "cantonName": "Basel-Landschaft",
   "party": "GRÜNE",
   "faction": "G",
-  "stance": "neutral",
+  "stance": "pending",
   "motions": []
  },
  {
@@ -827,7 +827,7 @@
   "cantonName": "Basel-Stadt",
   "party": "SP",
   "faction": "S",
-  "stance": "neutral",
+  "stance": "pending",
   "motions": []
  },
  {
@@ -937,7 +937,7 @@
   "cantonName": "Freiburg",
   "party": "M-E",
   "faction": "M-E",
-  "stance": "neutral",
+  "stance": "pending",
   "motions": []
  },
  {
@@ -950,7 +950,7 @@
   "cantonName": "Freiburg",
   "party": "FDP-Liberale",
   "faction": "RL",
-  "stance": "neutral",
+  "stance": "pending",
   "motions": []
  },
  {
@@ -1129,7 +1129,7 @@
   "cantonName": "Genf",
   "party": "MCG",
   "faction": "V",
-  "stance": "neutral",
+  "stance": "pending",
   "motions": []
  },
  {
@@ -1142,7 +1142,7 @@
   "cantonName": "Genf",
   "party": "SP",
   "faction": "S",
-  "stance": "neutral",
+  "stance": "pending",
   "motions": []
  },
  {
@@ -1168,7 +1168,7 @@
   "cantonName": "Glarus",
   "party": "FDP-Liberale",
   "faction": "RL",
-  "stance": "neutral",
+  "stance": "pending",
   "motions": []
  },
  {
@@ -1181,7 +1181,7 @@
   "cantonName": "Glarus",
   "party": "GRÜNE",
   "faction": "G",
-  "stance": "neutral",
+  "stance": "pending",
   "motions": []
  },
  {
@@ -1261,7 +1261,7 @@
   "cantonName": "Graubünden",
   "party": "M-E",
   "faction": "M-E",
-  "stance": "neutral",
+  "stance": "pending",
   "motions": []
  },
  {
@@ -1274,7 +1274,7 @@
   "cantonName": "Graubünden",
   "party": "FDP-Liberale",
   "faction": "RL",
-  "stance": "neutral",
+  "stance": "pending",
   "motions": []
  },
  {
@@ -1313,7 +1313,7 @@
   "cantonName": "Jura",
   "party": "SP",
   "faction": "S",
-  "stance": "neutral",
+  "stance": "pending",
   "motions": []
  },
  {
@@ -1326,7 +1326,7 @@
   "cantonName": "Jura",
   "party": "M-E",
   "faction": "M-E",
-  "stance": "neutral",
+  "stance": "pending",
   "motions": []
  },
  {
@@ -1462,7 +1462,7 @@
   "cantonName": "Luzern",
   "party": "M-E",
   "faction": "M-E",
-  "stance": "neutral",
+  "stance": "pending",
   "motions": []
  },
  {
@@ -1475,7 +1475,7 @@
   "cantonName": "Luzern",
   "party": "FDP-Liberale",
   "faction": "RL",
-  "stance": "neutral",
+  "stance": "pending",
   "motions": []
  },
  {
@@ -1546,7 +1546,7 @@
   "cantonName": "Neuenburg",
   "party": "GRÜNE",
   "faction": "G",
-  "stance": "neutral",
+  "stance": "pending",
   "motions": []
  },
  {
@@ -1559,7 +1559,7 @@
   "cantonName": "Neuenburg",
   "party": "SP",
   "faction": "S",
-  "stance": "neutral",
+  "stance": "pending",
   "motions": []
  },
  {
@@ -1585,7 +1585,7 @@
   "cantonName": "Nidwalden",
   "party": "FDP-Liberale",
   "faction": "RL",
-  "stance": "neutral",
+  "stance": "pending",
   "motions": []
  },
  {
@@ -1611,7 +1611,7 @@
   "cantonName": "Obwalden",
   "party": "M-E",
   "faction": "M-E",
-  "stance": "neutral",
+  "stance": "pending",
   "motions": []
  },
  {
@@ -1784,7 +1784,7 @@
   "cantonName": "St. Gallen",
   "party": "SVP",
   "faction": "V",
-  "stance": "neutral",
+  "stance": "pending",
   "motions": []
  },
  {
@@ -1797,7 +1797,7 @@
   "cantonName": "St. Gallen",
   "party": "M-E",
   "faction": "M-E",
-  "stance": "neutral",
+  "stance": "pending",
   "motions": []
  },
  {
@@ -1838,7 +1838,7 @@
   "cantonName": "Schaffhausen",
   "party": "FDP-Liberale",
   "faction": "RL",
-  "stance": "neutral",
+  "stance": "pending",
   "motions": []
  },
  {
@@ -1851,7 +1851,7 @@
   "cantonName": "Schaffhausen",
   "party": "SVP",
   "faction": "V",
-  "stance": "neutral",
+  "stance": "pending",
   "motions": []
  },
  {
@@ -1946,7 +1946,7 @@
   "cantonName": "Solothurn",
   "party": "M-E",
   "faction": "M-E",
-  "stance": "neutral",
+  "stance": "pending",
   "motions": []
  },
  {
@@ -1959,7 +1959,7 @@
   "cantonName": "Solothurn",
   "party": "SP",
   "faction": "S",
-  "stance": "neutral",
+  "stance": "pending",
   "motions": []
  },
  {
@@ -2026,7 +2026,7 @@
   "cantonName": "Schwyz",
   "party": "FDP-Liberale",
   "faction": "RL",
-  "stance": "neutral",
+  "stance": "pending",
   "motions": []
  },
  {
@@ -2039,7 +2039,7 @@
   "cantonName": "Schwyz",
   "party": "SVP",
   "faction": "V",
-  "stance": "neutral",
+  "stance": "pending",
   "motions": []
  },
  {
@@ -2130,7 +2130,7 @@
   "cantonName": "Thurgau",
   "party": "M-E",
   "faction": "M-E",
-  "stance": "neutral",
+  "stance": "pending",
   "motions": []
  },
  {
@@ -2143,7 +2143,7 @@
   "cantonName": "Thurgau",
   "party": "SVP",
   "faction": "V",
-  "stance": "neutral",
+  "stance": "pending",
   "motions": []
  },
  {
@@ -2268,7 +2268,7 @@
   "cantonName": "Tessin",
   "party": "SVP",
   "faction": "V",
-  "stance": "neutral",
+  "stance": "pending",
   "motions": []
  },
  {
@@ -2281,7 +2281,7 @@
   "cantonName": "Tessin",
   "party": "M-E",
   "faction": "M-E",
-  "stance": "neutral",
+  "stance": "pending",
   "motions": []
  },
  {
@@ -2307,7 +2307,7 @@
   "cantonName": "Uri",
   "party": "FDP-Liberale",
   "faction": "RL",
-  "stance": "neutral",
+  "stance": "pending",
   "motions": []
  },
  {
@@ -2320,7 +2320,7 @@
   "cantonName": "Uri",
   "party": "M-E",
   "faction": "M-E",
-  "stance": "neutral",
+  "stance": "pending",
   "motions": []
  },
  {
@@ -2602,7 +2602,7 @@
   "cantonName": "Waadt",
   "party": "FDP-Liberale",
   "faction": "RL",
-  "stance": "neutral",
+  "stance": "pending",
   "motions": []
  },
  {
@@ -2615,7 +2615,7 @@
   "cantonName": "Waadt",
   "party": "SP",
   "faction": "S",
-  "stance": "neutral",
+  "stance": "pending",
   "motions": []
  },
  {
@@ -2740,7 +2740,7 @@
   "cantonName": "Wallis",
   "party": "M-E",
   "faction": "M-E",
-  "stance": "neutral",
+  "stance": "pending",
   "motions": []
  },
  {
@@ -2753,7 +2753,7 @@
   "cantonName": "Wallis",
   "party": "M-E",
   "faction": "M-E",
-  "stance": "neutral",
+  "stance": "pending",
   "motions": []
  },
  {
@@ -2809,7 +2809,7 @@
   "cantonName": "Zug",
   "party": "M-E",
   "faction": "M-E",
-  "stance": "neutral",
+  "stance": "pending",
   "motions": []
  },
  {
@@ -2822,7 +2822,7 @@
   "cantonName": "Zug",
   "party": "FDP-Liberale",
   "faction": "RL",
-  "stance": "neutral",
+  "stance": "pending",
   "motions": []
  },
  {
@@ -3331,7 +3331,7 @@
   "cantonName": "Zürich",
   "party": "-",
   "faction": "FRAKTIONSLOS",
-  "stance": "neutral",
+  "stance": "pending",
   "motions": []
  },
  {
@@ -3344,7 +3344,7 @@
   "cantonName": "Zürich",
   "party": "glp",
   "faction": "GL",
-  "stance": "neutral",
+  "stance": "pending",
   "motions": []
  }
 ]

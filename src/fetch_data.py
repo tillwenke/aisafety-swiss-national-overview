@@ -116,7 +116,10 @@ def main():
         if not d:
             continue
         cid = d["id"]
-        st = stance.get(cid, {"stance": "neutral", "motions": []})
+        # The motions were tabled in the National Council, so Council of States
+        # members could not sign them: "pending" (no position yet), not "neutral".
+        default = "pending" if d.get("council") == "S" else "neutral"
+        st = stance.get(cid, {"stance": default, "motions": []})
         members.append({
             "id": cid,
             "name": f"{d.get('lastName','')} {d.get('firstName','')}".strip(),
